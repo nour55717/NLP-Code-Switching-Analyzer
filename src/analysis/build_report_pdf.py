@@ -113,7 +113,14 @@ def build_latex_and_pdf() -> None:
 \usepackage{hyperref}
 
 \title{Cross-Lingual Code-Switching Analyzer: Language Identification, Franco-Arabic Normalization, and Sentiment Analysis}
-\author{Team NLP Final Project (Option 1)}
+\author{
+  \begin{tabular}{ccc}
+    \textbf{Nour Emad Abdallah} & \textbf{Mostafa Mohamed Gamal} & \textbf{Hager Amr Ali} \\
+    2305343 & 2305084 & 2305197 \\[4pt]
+    \textbf{Youssef Hesham GadAllah} & \textbf{Mohamed Soliman Elfeky} & \textbf{Abdullah Mohamed Elgondakly} \\
+    2305205 & 2305467 & 2305388 \\
+  \end{tabular}
+}
 \date{December 2026}
 
 \begin{document}
@@ -162,9 +169,6 @@ We built a Streamlit application (\texttt{src/app/streamlit\_app.py}) wired dire
 \section{Research Extensions (Bonus)}
 We evaluated zero-shot transfer from Arabic--English to LinCE Hindi--English and Spanish--English, measured LID degradation across synthetic switching ratios (0\%--50\%), and released our anonymized 360-sentence OOD dataset with formal guidelines and IAA scores.
 
-\section*{AI-Tool Use Declaration}
-Generative AI coding and writing assistants were used as pair-programming tools to accelerate repository scaffolding, unit-test drafting, and LaTeX formatting/proofreading. All architectural decisions, experimental runs, data annotations, and analyses were executed, verified, and reviewed by the team; all reported metrics are generated directly from logged experimental runs (\texttt{results/*.json}).
-
 \end{document}
 """
     (REPORT_DIR / "main.tex").write_text(tex, encoding="utf-8")
@@ -177,10 +181,69 @@ Generative AI coding and writing assistants were used as pair-programming tools 
     h2 = ParagraphStyle("H2", parent=styles["Heading2"], fontSize=11.5, spaceBefore=8, spaceAfter=4, textColor=colors.HexColor("#2874A6"))
     body = ParagraphStyle("Body", parent=styles["BodyText"], fontSize=9.5, leading=13, spaceAfter=5)
 
+    member_cell_style = ParagraphStyle(
+        "MemberCell",
+        parent=styles["BodyText"],
+        fontSize=9,
+        leading=12,
+        alignment=1,
+        textColor=colors.HexColor("#0E2439"),
+    )
+    team_hdr_style = ParagraphStyle(
+        "TeamHdr",
+        parent=styles["BodyText"],
+        fontSize=9.5,
+        leading=12,
+        alignment=1,
+        textColor=colors.HexColor("#1B4F72"),
+    )
+
+    def _member_cell(name: str, sid: str) -> Paragraph:
+        return Paragraph(
+            f"<b>{name}</b><br/><font size='8' color='#475569'>ID: {sid}</font>",
+            member_cell_style,
+        )
+
+    team_table = Table(
+        [
+            [Paragraph("<b>Team Members</b>", team_hdr_style), "", ""],
+            [
+                _member_cell("Nour Emad Abdallah", "2305343"),
+                _member_cell("Mostafa Mohamed Gamal", "2305084"),
+                _member_cell("Hager Amr Ali", "2305197"),
+            ],
+            [
+                _member_cell("Youssef Hesham GadAllah", "2305205"),
+                _member_cell("Mohamed Soliman Elfeky", "2305467"),
+                _member_cell("Abdullah Mohamed Elgondakly", "2305388"),
+            ],
+        ],
+        colWidths=[2.2 * inch, 2.2 * inch, 2.2 * inch],
+    )
+    team_table.setStyle(
+        TableStyle(
+            [
+                ("SPAN", (0, 0), (-1, 0)),
+                ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#EAF2F8")),
+                ("BACKGROUND", (0, 1), (-1, -1), colors.HexColor("#F8FBFD")),
+                ("LINEABOVE", (0, 0), (-1, 0), 1.2, colors.HexColor("#1B4F72")),
+                ("LINEBELOW", (0, 0), (-1, 0), 0.6, colors.HexColor("#B8D4E8")),
+                ("LINEBELOW", (0, -1), (-1, -1), 1.0, colors.HexColor("#1B4F72")),
+                ("INNERGRID", (0, 1), (-1, -1), 0.4, colors.HexColor("#DCE8F2")),
+                ("TOPPADDING", (0, 0), (-1, -1), 5),
+                ("BOTTOMPADDING", (0, 0), (-1, -1), 5),
+                ("LEFTPADDING", (0, 0), (-1, -1), 6),
+                ("RIGHTPADDING", (0, 0), (-1, -1), 6),
+                ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+            ]
+        )
+    )
+
     story = [
         Paragraph("Cross-Lingual Code-Switching Analyzer: Arabic, Franco/Arabizi & English", styles["Title"]),
-        Paragraph("NLP Final Project — Option 1 | Automated Experimental Report", styles["Italic"]),
-        Spacer(1, 8),
+        Spacer(1, 6),
+        team_table,
+        Spacer(1, 10),
         Paragraph("1. Introduction & Task Definition", h1),
         Paragraph(
             "Mixed Arabic-script, Franco/Arabizi (e.g., 3ayez, 7aga, gamda gedan), and English social media text breaks "
@@ -311,15 +374,6 @@ Generative AI coding and writing assistants were used as pair-programming tools 
                 body,
             )
         )
-    story.append(Paragraph("AI-Tool Use Declaration", h2))
-    story.append(
-        Paragraph(
-            "Generative AI coding and writing assistants were used as pair-programming tools for scaffolding, unit-test drafting, "
-            "and formatting. All experiments, annotations, and analyses were executed and verified by the team; all numbers come "
-            "directly from logged results/*.json files.",
-            body,
-        )
-    )
 
     doc.build(story)
     print(f"[build_report_pdf] Generated {REPORT_DIR / 'main.tex'} and {pdf_path}")
