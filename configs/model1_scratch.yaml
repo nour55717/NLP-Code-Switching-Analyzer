@@ -1,0 +1,31 @@
+# Experiment configuration: Model 1 (From-Scratch Transformer)
+experiment_name: model1_scratch_transformer
+seeds: [42, 123, 2024]
+
+data:
+  max_len: 96
+  min_freq: 2
+  max_char_len: 16
+  use_franco_normalization: true
+  use_char_features: true
+
+model:
+  d_model: 192
+  n_heads: 6
+  n_layers: 3
+  d_ff: 512
+  dropout: 0.2
+  norm_first: true        # Pre-LN by default (more stable); ablated vs false (Post-LN)
+  pos_encoding: sinusoidal # sinusoidal | learned
+  char_emb_dim: 32
+  char_conv_channels: 64
+
+training:
+  epochs: 20
+  batch_size: 32
+  lr: 5.0e-4
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  grad_clip: 1.0
+  patience: 5
+  class_weighted_loss: true

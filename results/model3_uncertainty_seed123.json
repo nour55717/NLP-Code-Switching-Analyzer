@@ -1,0 +1,165 @@
+{
+  "run_name": "model3_uncertainty",
+  "model_family": "multitask_encoder",
+  "backbone": "xlm-roberta-base",
+  "seed": 123,
+  "device": "cuda",
+  "params": {
+    "total_params": 278048264,
+    "trainable_params": 85649672
+  },
+  "hyperparameters": {
+    "model_name": "xlm-roberta-base",
+    "loss_weighting": "uncertainty",
+    "lambda_lid": 1.0,
+    "lambda_sent": 1.0,
+    "sampling_strategy": "proportional",
+    "lr": 5e-05,
+    "batch_size": 16,
+    "grad_accum_steps": 1,
+    "dropout": 0.15,
+    "use_franco_normalization": true
+  },
+  "learned_task_weights": {
+    "eff_weight_lid": 0.5045420527458191,
+    "eff_weight_sent": 0.5074223875999451,
+    "log_var_lid": -0.009043140336871147,
+    "log_var_sent": -0.014735681004822254
+  },
+  "best_epoch": 3,
+  "epochs_ran": 3,
+  "train_wall_sec": 213.3969982000126,
+  "peak_vram_mb": 1402.4794921875,
+  "dev_inference_ms_per_sample": 1.4646853469541004,
+  "dev_lid_metrics": {
+    "macro_f1": 0.9112972624432091,
+    "micro_f1": 0.9524910414980927,
+    "accuracy": 0.9524910414980927,
+    "per_class_f1": {
+      "AR": 0.9731480814916132,
+      "EN": 0.932009167303285,
+      "OTHER_NE": 0.8287345385347288
+    },
+    "confusion_matrix": [
+      [
+        6759,
+        15,
+        182
+      ],
+      [
+        36,
+        610,
+        20
+      ],
+      [
+        140,
+        18,
+        871
+      ]
+    ],
+    "labels": [
+      "AR",
+      "EN",
+      "OTHER_NE"
+    ],
+    "n_tokens": 8651
+  },
+  "dev_sent_metrics": {
+    "macro_f1": 0.7860246794170026,
+    "accuracy": 0.7999139414802066,
+    "per_class_f1": {
+      "Negative": 0.8378684807256236,
+      "Neutral": 0.8249585864163446,
+      "Positive": 0.6952469711090401
+    },
+    "confusion_matrix": [
+      [
+        739,
+        92,
+        86
+      ],
+      [
+        46,
+        747,
+        66
+      ],
+      [
+        62,
+        113,
+        373
+      ]
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "n_examples": 2324
+  },
+  "test_lid_metrics": {
+    "macro_f1": 0.9098472965582372,
+    "micro_f1": 0.954130702836005,
+    "accuracy": 0.954130702836005,
+    "per_class_f1": {
+      "AR": 0.9746301831838737,
+      "EN": 0.9017447199265382,
+      "OTHER_NE": 0.8531669865642995
+    },
+    "confusion_matrix": [
+      [
+        6358,
+        23,
+        145
+      ],
+      [
+        43,
+        491,
+        12
+      ],
+      [
+        120,
+        29,
+        889
+      ]
+    ],
+    "labels": [
+      "AR",
+      "EN",
+      "OTHER_NE"
+    ],
+    "n_tokens": 8110
+  },
+  "test_sent_metrics": {
+    "macro_f1": 0.8021667505972639,
+    "accuracy": 0.8128227194492255,
+    "per_class_f1": {
+      "Negative": 0.8359550561797753,
+      "Neutral": 0.8402699662542182,
+      "Positive": 0.7302752293577982
+    },
+    "confusion_matrix": [
+      [
+        744,
+        85,
+        89
+      ],
+      [
+        56,
+        747,
+        56
+      ],
+      [
+        62,
+        87,
+        398
+      ]
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "n_examples": 2324
+  },
+  "checkpoint_dir": "D:\\Semester 7\\NLP\\final project\\checkpoints\\model3_uncertainty_seed123"
+}

@@ -1,0 +1,96 @@
+{
+  "run_name": "model1",
+  "model_family": "scratch_transformer",
+  "task": "lid",
+  "seed": 2024,
+  "device": "cuda",
+  "params": {
+    "total_params": 1077510,
+    "trainable_params": 1077510
+  },
+  "hyperparameters": {
+    "d_model": 128,
+    "n_heads": 4,
+    "n_layers": 2,
+    "d_ff": 256,
+    "dropout": 0.2,
+    "norm_first": true,
+    "pos_encoding": "sinusoidal",
+    "use_franco_normalization": true,
+    "use_char_features": true,
+    "lr": 0.0005,
+    "batch_size": 32
+  },
+  "best_epoch": 15,
+  "epochs_ran": 18,
+  "train_wall_sec": 30.878785699998843,
+  "peak_vram_mb": 198.40185546875,
+  "dev_inference_ms_per_sample": 0.42840097087109913,
+  "dev_metrics": {
+    "macro_f1": 0.8360371823113613,
+    "micro_f1": 0.9113397295110391,
+    "accuracy": 0.9113397295110391,
+    "per_class_f1": {
+      "AR": 0.9493460510152467,
+      "EN": 0.8640483383685801,
+      "OTHER_NE": 0.6947171575502571
+    },
+    "confusion_matrix": [
+      [
+        6569,
+        49,
+        338
+      ],
+      [
+        65,
+        572,
+        29
+      ],
+      [
+        249,
+        37,
+        743
+      ]
+    ],
+    "labels": [
+      "AR",
+      "EN",
+      "OTHER_NE"
+    ],
+    "n_tokens": 8651
+  },
+  "test_metrics": {
+    "macro_f1": 0.8415293961412988,
+    "micro_f1": 0.9157829839704069,
+    "accuracy": 0.9157829839704069,
+    "per_class_f1": {
+      "AR": 0.9519778359242728,
+      "EN": 0.8383017163504969,
+      "OTHER_NE": 0.7343086361491269
+    },
+    "confusion_matrix": [
+      [
+        6185,
+        55,
+        286
+      ],
+      [
+        65,
+        464,
+        17
+      ],
+      [
+        218,
+        42,
+        778
+      ]
+    ],
+    "labels": [
+      "AR",
+      "EN",
+      "OTHER_NE"
+    ],
+    "n_tokens": 8110
+  },
+  "checkpoint_dir": "D:\\Semester 7\\NLP\\final project\\checkpoints\\model1_lid_seed2024"
+}

@@ -1,0 +1,159 @@
+{
+  "rule_only": {
+    "exact_match": 0.29507364144235654,
+    "cer": 0.2222222222222222,
+    "n_pairs": 1969
+  },
+  "lexicon_plus_rule": {
+    "exact_match": 0.3006602336211275,
+    "cer": 0.2201853549241267,
+    "n_pairs": 1969
+  },
+  "lexicon_plus_ranker_plus_rule": {
+    "exact_match": 0.34230573895378363,
+    "cer": 0.20124248905183828,
+    "n_pairs": 1969
+  },
+  "examples": [
+    {
+      "arabizi": "jbtele",
+      "gold_arabic": "جبتيلي",
+      "rule_only": "جبتلي",
+      "lexicon_rule": "جبتلي",
+      "lexicon_ranker_rule": "جبتلي"
+    },
+    {
+      "arabizi": "bkhafsh",
+      "gold_arabic": "بخافش",
+      "rule_only": "بخفش",
+      "lexicon_rule": "بخفش",
+      "lexicon_ranker_rule": "بخفش"
+    },
+    {
+      "arabizi": "sorty",
+      "gold_arabic": "صورتي",
+      "rule_only": "سورتي",
+      "lexicon_rule": "سورتي",
+      "lexicon_ranker_rule": "صرت"
+    },
+    {
+      "arabizi": "tkobha",
+      "gold_arabic": "تكبها",
+      "rule_only": "تكوبها",
+      "lexicon_rule": "تكوبها",
+      "lexicon_ranker_rule": "تكوبها"
+    },
+    {
+      "arabizi": "l8esas",
+      "gold_arabic": "القصص",
+      "rule_only": "لغساس",
+      "lexicon_rule": "لغساس",
+      "lexicon_ranker_rule": "لغساس"
+    },
+    {
+      "arabizi": "3leko",
+      "gold_arabic": "عليكوا",
+      "rule_only": "علكو",
+      "lexicon_rule": "عليكو",
+      "lexicon_ranker_rule": "عليكو"
+    },
+    {
+      "arabizi": "safl",
+      "gold_arabic": "سافل",
+      "rule_only": "سفل",
+      "lexicon_rule": "سفل",
+      "lexicon_ranker_rule": "سافل"
+    },
+    {
+      "arabizi": "bkhls",
+      "gold_arabic": "بخلص",
+      "rule_only": "بخلس",
+      "lexicon_rule": "بخلس",
+      "lexicon_ranker_rule": "بخلس"
+    },
+    {
+      "arabizi": "fra6ah",
+      "gold_arabic": "فراطه",
+      "rule_only": "فرطاه",
+      "lexicon_rule": "فرطاه",
+      "lexicon_ranker_rule": "فراطه"
+    },
+    {
+      "arabizi": "el5latat",
+      "gold_arabic": "الخلطات",
+      "rule_only": "الخلتات",
+      "lexicon_rule": "الخلتات",
+      "lexicon_ranker_rule": "الخلتات"
+    },
+    {
+      "arabizi": "msha3re",
+      "gold_arabic": "مشاعري",
+      "rule_only": "مشعري",
+      "lexicon_rule": "مشعري",
+      "lexicon_ranker_rule": "مشاعر"
+    },
+    {
+      "arabizi": "twa83etha",
+      "gold_arabic": "توقعتها",
+      "rule_only": "توغعثا",
+      "lexicon_rule": "توغعثا",
+      "lexicon_ranker_rule": "توغعثا"
+    },
+    {
+      "arabizi": "Roz",
+      "gold_arabic": "رز",
+      "rule_only": "روز",
+      "lexicon_rule": "روز",
+      "lexicon_ranker_rule": "روز"
+    },
+    {
+      "arabizi": "8a9di",
+      "gold_arabic": "قصدي",
+      "rule_only": "غقدي",
+      "lexicon_rule": "غقدي",
+      "lexicon_ranker_rule": "غقدي"
+    },
+    {
+      "arabizi": "lessa",
+      "gold_arabic": "لسا",
+      "rule_only": "لسسا",
+      "lexicon_rule": "لسه",
+      "lexicon_ranker_rule": "لسه"
+    },
+    {
+      "arabizi": "Mabrook",
+      "gold_arabic": "مبرووك",
+      "rule_only": "مبروك",
+      "lexicon_rule": "مبروك",
+      "lexicon_ranker_rule": "مبروك"
+    },
+    {
+      "arabizi": "ma8barah",
+      "gold_arabic": "مقبره",
+      "rule_only": "مغبراه",
+      "lexicon_rule": "مغبراه",
+      "lexicon_ranker_rule": "مغبراه"
+    },
+    {
+      "arabizi": "3kefko",
+      "gold_arabic": "عكيفكو",
+      "rule_only": "عكفكو",
+      "lexicon_rule": "عكفكو",
+      "lexicon_ranker_rule": "عكفكو"
+    },
+    {
+      "arabizi": "ra3i",
+      "gold_arabic": "راعي",
+      "rule_only": "رعي",
+      "lexicon_rule": "رعي",
+      "lexicon_ranker_rule": "رعي"
+    },
+    {
+      "arabizi": "39a8el",
+      "gold_arabic": "عصاقيل",
+      "rule_only": "عقغل",
+      "lexicon_rule": "عقغل",
+      "lexicon_ranker_rule": "عقغل"
+    }
+  ]
+}

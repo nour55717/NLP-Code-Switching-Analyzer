@@ -1,0 +1,24 @@
+# Experiment configuration: Model 2 (Fine-tuned Pretrained Encoders)
+experiment_name: model2_finetune_encoder
+seeds: [42, 123, 2024]
+
+backbones:
+  - xlm-roberta-base
+  - UBC-NLP/MARBERTv2
+  - bert-base-multilingual-cased
+
+data:
+  max_len: 128
+  use_franco_normalization: true
+
+training:
+  epochs: 5
+  batch_size: 8
+  grad_accum_steps: 2     # Effective batch size = 16 (fits 4 GB RTX 3050 VRAM)
+  fp16: true
+  lr: 3.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  grad_clip: 1.0
+  patience: 2
+  class_weighted_loss: true

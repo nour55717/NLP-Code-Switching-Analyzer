@@ -1,0 +1,344 @@
+{
+  "oov_report": {
+    "vocab_size_raw": 21963,
+    "vocab_size_norm": 21941,
+    "lid_dev_raw": {
+      "total_tokens": 8651,
+      "oov_tokens": 1768,
+      "token_oov_rate": 0.2043694370592995,
+      "unique_types": 4313,
+      "oov_types": 1686,
+      "type_oov_rate": 0.3909111987015998
+    },
+    "lid_dev_norm": {
+      "total_tokens": 8651,
+      "oov_tokens": 1761,
+      "token_oov_rate": 0.2035602820483181,
+      "unique_types": 4305,
+      "oov_types": 1680,
+      "type_oov_rate": 0.3902439024390244
+    },
+    "lid_test_raw": {
+      "total_tokens": 8110,
+      "oov_tokens": 1649,
+      "token_oov_rate": 0.2033292231812577,
+      "unique_types": 4151,
+      "oov_types": 1589,
+      "type_oov_rate": 0.3827993254637437
+    },
+    "lid_test_norm": {
+      "total_tokens": 8110,
+      "oov_tokens": 1637,
+      "token_oov_rate": 0.20184956843403207,
+      "unique_types": 4142,
+      "oov_types": 1578,
+      "type_oov_rate": 0.3809753742153549
+    },
+    "sent_dev_raw": {
+      "total_tokens": 51506,
+      "oov_tokens": 7106,
+      "token_oov_rate": 0.13796450898924398,
+      "unique_types": 14852,
+      "oov_types": 6618,
+      "type_oov_rate": 0.44559655265284137
+    },
+    "sent_dev_norm": {
+      "total_tokens": 51506,
+      "oov_tokens": 7093,
+      "token_oov_rate": 0.13771211121034443,
+      "unique_types": 14831,
+      "oov_types": 6607,
+      "type_oov_rate": 0.44548580675611893
+    }
+  },
+  "fertility": {
+    "XLM-R": {
+      "model_id": "xlm-roberta-base",
+      "vocab_size": 250002,
+      "arabic_mean_subwords": 1.685,
+      "english_mean_subwords": 1.4883333333333333,
+      "franco_raw_mean_subwords": 3.2066666666666666,
+      "franco_normalized_mean_subwords": 2.3583333333333334
+    },
+    "MARBERTv2": {
+      "model_id": "UBC-NLP/MARBERTv2",
+      "vocab_size": 100000,
+      "arabic_mean_subwords": 1.1583333333333334,
+      "english_mean_subwords": 1.8533333333333333,
+      "franco_raw_mean_subwords": 3.56,
+      "franco_normalized_mean_subwords": 1.5116666666666667
+    },
+    "mBERT": {
+      "model_id": "bert-base-multilingual-cased",
+      "vocab_size": 119547,
+      "arabic_mean_subwords": 2.2783333333333333,
+      "english_mean_subwords": 1.495,
+      "franco_raw_mean_subwords": 3.2783333333333333,
+      "franco_normalized_mean_subwords": 2.901666666666667
+    }
+  },
+  "probe_examples": {
+    "الفيلم": {
+      "XLM-R": {
+        "raw_pieces": [
+          "▁الفيلم"
+        ],
+        "norm_word": "الفيلم",
+        "norm_pieces": [
+          "▁الفيلم"
+        ]
+      },
+      "MARBERTv2": {
+        "raw_pieces": [
+          "الفيلم"
+        ],
+        "norm_word": "الفيلم",
+        "norm_pieces": [
+          "الفيلم"
+        ]
+      },
+      "mBERT": {
+        "raw_pieces": [
+          "الفيلم"
+        ],
+        "norm_word": "الفيلم",
+        "norm_pieces": [
+          "الفيلم"
+        ]
+      }
+    },
+    "كانت": {
+      "XLM-R": {
+        "raw_pieces": [
+          "▁كانت"
+        ],
+        "norm_word": "كانت",
+        "norm_pieces": [
+          "▁كانت"
+        ]
+      },
+      "MARBERTv2": {
+        "raw_pieces": [
+          "كانت"
+        ],
+        "norm_word": "كانت",
+        "norm_pieces": [
+          "كانت"
+        ]
+      },
+      "mBERT": {
+        "raw_pieces": [
+          "كانت"
+        ],
+        "norm_word": "كانت",
+        "norm_pieces": [
+          "كانت"
+        ]
+      }
+    },
+    "gamda": {
+      "XLM-R": {
+        "raw_pieces": [
+          "▁gam",
+          "da"
+        ],
+        "norm_word": "جامده",
+        "norm_pieces": [
+          "▁جام",
+          "ده"
+        ]
+      },
+      "MARBERTv2": {
+        "raw_pieces": [
+          "gam",
+          "##da"
+        ],
+        "norm_word": "جامده",
+        "norm_pieces": [
+          "جامده"
+        ]
+      },
+      "mBERT": {
+        "raw_pieces": [
+          "ga",
+          "##mda"
+        ],
+        "norm_word": "جامده",
+        "norm_pieces": [
+          "جام",
+          "##ده"
+        ]
+      }
+    },
+    "gedaaaan": {
+      "XLM-R": {
+        "raw_pieces": [
+          "▁ged",
+          "aaaa",
+          "n"
+        ],
+        "norm_word": "جدا",
+        "norm_pieces": [
+          "▁جدا"
+        ]
+      },
+      "MARBERTv2": {
+        "raw_pieces": [
+          "ge",
+          "##da",
+          "##aa",
+          "##an"
+        ],
+        "norm_word": "جدا",
+        "norm_pieces": [
+          "جدا"
+        ]
+      },
+      "mBERT": {
+        "raw_pieces": [
+          "ge",
+          "##da",
+          "##aa",
+          "##an"
+        ],
+        "norm_word": "جدا",
+        "norm_pieces": [
+          "جدا"
+        ]
+      }
+    },
+    "3ayez": {
+      "XLM-R": {
+        "raw_pieces": [
+          "▁3",
+          "aye",
+          "z"
+        ],
+        "norm_word": "عايز",
+        "norm_pieces": [
+          "▁عا",
+          "يز"
+        ]
+      },
+      "MARBERTv2": {
+        "raw_pieces": [
+          "3",
+          "##ay",
+          "##ez"
+        ],
+        "norm_word": "عايز",
+        "norm_pieces": [
+          "عايز"
+        ]
+      },
+      "mBERT": {
+        "raw_pieces": [
+          "3a",
+          "##ye",
+          "##z"
+        ],
+        "norm_word": "عايز",
+        "norm_pieces": [
+          "ع",
+          "##اي",
+          "##ز"
+        ]
+      }
+    },
+    "7aga": {
+      "XLM-R": {
+        "raw_pieces": [
+          "▁7",
+          "aga"
+        ],
+        "norm_word": "حاجه",
+        "norm_pieces": [
+          "▁حاج",
+          "ه"
+        ]
+      },
+      "MARBERTv2": {
+        "raw_pieces": [
+          "7",
+          "##aga"
+        ],
+        "norm_word": "حاجه",
+        "norm_pieces": [
+          "حاجه"
+        ]
+      },
+      "mBERT": {
+        "raw_pieces": [
+          "7",
+          "##aga"
+        ],
+        "norm_word": "حاجه",
+        "norm_pieces": [
+          "ح",
+          "##اج",
+          "##ه"
+        ]
+      }
+    },
+    "movie": {
+      "XLM-R": {
+        "raw_pieces": [
+          "▁movie"
+        ],
+        "norm_word": "movie",
+        "norm_pieces": [
+          "▁movie"
+        ]
+      },
+      "MARBERTv2": {
+        "raw_pieces": [
+          "movie"
+        ],
+        "norm_word": "movie",
+        "norm_pieces": [
+          "movie"
+        ]
+      },
+      "mBERT": {
+        "raw_pieces": [
+          "movie"
+        ],
+        "norm_word": "movie",
+        "norm_pieces": [
+          "movie"
+        ]
+      }
+    },
+    "amazing": {
+      "XLM-R": {
+        "raw_pieces": [
+          "▁amazing"
+        ],
+        "norm_word": "amazing",
+        "norm_pieces": [
+          "▁amazing"
+        ]
+      },
+      "MARBERTv2": {
+        "raw_pieces": [
+          "amazing"
+        ],
+        "norm_word": "amazing",
+        "norm_pieces": [
+          "amazing"
+        ]
+      },
+      "mBERT": {
+        "raw_pieces": [
+          "ama",
+          "##zing"
+        ],
+        "norm_word": "amazing",
+        "norm_pieces": [
+          "ama",
+          "##zing"
+        ]
+      }
+    }
+  }
+}

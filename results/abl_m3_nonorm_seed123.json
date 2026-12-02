@@ -1,0 +1,163 @@
+{
+  "run_name": "abl_m3_nonorm",
+  "model_family": "multitask_encoder",
+  "backbone": "xlm-roberta-base",
+  "seed": 123,
+  "device": "cuda",
+  "params": {
+    "total_params": 278048262,
+    "trainable_params": 85649670
+  },
+  "hyperparameters": {
+    "model_name": "xlm-roberta-base",
+    "loss_weighting": "fixed",
+    "lambda_lid": 1.0,
+    "lambda_sent": 1.0,
+    "sampling_strategy": "proportional",
+    "lr": 5e-05,
+    "batch_size": 16,
+    "grad_accum_steps": 1,
+    "dropout": 0.15,
+    "use_franco_normalization": false
+  },
+  "learned_task_weights": {
+    "eff_weight_lid": 1.0,
+    "eff_weight_sent": 1.0
+  },
+  "best_epoch": 3,
+  "epochs_ran": 3,
+  "train_wall_sec": 213.67716160000418,
+  "peak_vram_mb": 1402.4765625,
+  "dev_inference_ms_per_sample": 1.4446129270955723,
+  "dev_lid_metrics": {
+    "macro_f1": 0.9218889947050508,
+    "micro_f1": 0.956999190844989,
+    "accuracy": 0.956999190844989,
+    "per_class_f1": {
+      "AR": 0.97520184544406,
+      "EN": 0.9481592787377912,
+      "OTHER_NE": 0.8423058599333015
+    },
+    "confusion_matrix": [
+      [
+        6764,
+        15,
+        177
+      ],
+      [
+        26,
+        631,
+        9
+      ],
+      [
+        126,
+        19,
+        884
+      ]
+    ],
+    "labels": [
+      "AR",
+      "EN",
+      "OTHER_NE"
+    ],
+    "n_tokens": 8651
+  },
+  "dev_sent_metrics": {
+    "macro_f1": 0.7893740659655322,
+    "accuracy": 0.8033562822719449,
+    "per_class_f1": {
+      "Negative": 0.8425153032832499,
+      "Neutral": 0.825041922861934,
+      "Positive": 0.7005649717514124
+    },
+    "confusion_matrix": [
+      [
+        757,
+        83,
+        77
+      ],
+      [
+        56,
+        738,
+        65
+      ],
+      [
+        67,
+        109,
+        372
+      ]
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "n_examples": 2324
+  },
+  "test_lid_metrics": {
+    "macro_f1": 0.9162233369941748,
+    "micro_f1": 0.9549938347718866,
+    "accuracy": 0.9549938347718866,
+    "per_class_f1": {
+      "AR": 0.9749500537882281,
+      "EN": 0.9291479820627803,
+      "OTHER_NE": 0.844571975131516
+    },
+    "confusion_matrix": [
+      [
+        6344,
+        23,
+        159
+      ],
+      [
+        17,
+        518,
+        11
+      ],
+      [
+        127,
+        28,
+        883
+      ]
+    ],
+    "labels": [
+      "AR",
+      "EN",
+      "OTHER_NE"
+    ],
+    "n_tokens": 8110
+  },
+  "test_sent_metrics": {
+    "macro_f1": 0.798450450294801,
+    "accuracy": 0.8102409638554217,
+    "per_class_f1": {
+      "Negative": 0.8428019856591286,
+      "Neutral": 0.8324757004002287,
+      "Positive": 0.7200736648250461
+    },
+    "confusion_matrix": [
+      [
+        764,
+        71,
+        83
+      ],
+      [
+        66,
+        728,
+        65
+      ],
+      [
+        65,
+        91,
+        391
+      ]
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "n_examples": 2324
+  },
+  "checkpoint_dir": "D:\\Semester 7\\NLP\\final project\\checkpoints\\abl_m3_nonorm_seed123"
+}

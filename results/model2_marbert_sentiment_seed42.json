@@ -1,0 +1,92 @@
+{
+  "run_name": "model2_marbert",
+  "model_family": "pretrained_encoder",
+  "backbone": "UBC-NLP/MARBERTv2",
+  "task": "sentiment",
+  "seed": 42,
+  "device": "cuda",
+  "params": {
+    "total_params": 162843651,
+    "trainable_params": 85647363
+  },
+  "hyperparameters": {
+    "model_name": "UBC-NLP/MARBERTv2",
+    "lr": 5e-05,
+    "batch_size": 16,
+    "grad_accum_steps": 1,
+    "dropout": 0.1,
+    "max_len": 72,
+    "use_franco_normalization": true,
+    "fp16": true
+  },
+  "best_epoch": 3,
+  "epochs_ran": 3,
+  "train_wall_sec": 140.7167899000051,
+  "peak_vram_mb": 1182.4443359375,
+  "dev_inference_ms_per_sample": 1.3321218158311985,
+  "dev_metrics": {
+    "macro_f1": 0.8245934131509469,
+    "accuracy": 0.8343373493975904,
+    "per_class_f1": {
+      "Negative": 0.875766016713092,
+      "Neutral": 0.8386363636363636,
+      "Positive": 0.7593778591033852
+    },
+    "confusion_matrix": [
+      [
+        786,
+        80,
+        51
+      ],
+      [
+        42,
+        738,
+        79
+      ],
+      [
+        50,
+        83,
+        415
+      ]
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "n_examples": 2324
+  },
+  "test_metrics": {
+    "macro_f1": 0.8350224311536244,
+    "accuracy": 0.8455249569707401,
+    "per_class_f1": {
+      "Negative": 0.8865866957470011,
+      "Neutral": 0.851508120649652,
+      "Positive": 0.7669724770642202
+    },
+    "confusion_matrix": [
+      [
+        813,
+        60,
+        45
+      ],
+      [
+        45,
+        734,
+        80
+      ],
+      [
+        58,
+        71,
+        418
+      ]
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "n_examples": 2324
+  },
+  "checkpoint_dir": "D:\\Semester 7\\NLP\\final project\\checkpoints\\model2_marbert_sentiment_seed42"
+}

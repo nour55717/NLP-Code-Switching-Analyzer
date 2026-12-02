@@ -1,0 +1,92 @@
+{
+  "run_name": "abl_xlmr_nonorm",
+  "model_family": "pretrained_encoder",
+  "backbone": "xlm-roberta-base",
+  "task": "sentiment",
+  "seed": 123,
+  "device": "cuda",
+  "params": {
+    "total_params": 278045955,
+    "trainable_params": 85647363
+  },
+  "hyperparameters": {
+    "model_name": "xlm-roberta-base",
+    "lr": 5e-05,
+    "batch_size": 16,
+    "grad_accum_steps": 1,
+    "dropout": 0.1,
+    "max_len": 72,
+    "use_franco_normalization": false,
+    "fp16": true
+  },
+  "best_epoch": 3,
+  "epochs_ran": 3,
+  "train_wall_sec": 159.20591650001006,
+  "peak_vram_mb": 1402.44677734375,
+  "dev_inference_ms_per_sample": 1.4340286574922758,
+  "dev_metrics": {
+    "macro_f1": 0.7954850575445217,
+    "accuracy": 0.8085197934595525,
+    "per_class_f1": {
+      "Negative": 0.8445682451253482,
+      "Neutral": 0.8342792281498297,
+      "Positive": 0.7076076993583869
+    },
+    "confusion_matrix": [
+      [
+        758,
+        75,
+        84
+      ],
+      [
+        51,
+        735,
+        73
+      ],
+      [
+        69,
+        93,
+        386
+      ]
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "n_examples": 2324
+  },
+  "test_metrics": {
+    "macro_f1": 0.8014205099715485,
+    "accuracy": 0.8115318416523236,
+    "per_class_f1": {
+      "Negative": 0.8479467258601554,
+      "Neutral": 0.8274259151656014,
+      "Positive": 0.7288888888888889
+    },
+    "confusion_matrix": [
+      [
+        764,
+        71,
+        83
+      ],
+      [
+        62,
+        712,
+        85
+      ],
+      [
+        58,
+        79,
+        410
+      ]
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "n_examples": 2324
+  },
+  "checkpoint_dir": "D:\\Semester 7\\NLP\\final project\\checkpoints\\abl_xlmr_nonorm_sentiment_seed123"
+}

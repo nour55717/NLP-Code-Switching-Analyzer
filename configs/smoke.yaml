@@ -1,0 +1,23 @@
+# Smoke-test configuration (runs end-to-end in < 2 minutes)
+experiment_name: smoke_test
+seeds: [42]
+
+data:
+  lid_limit: 120
+  sent_limit: 200
+  max_len: 64
+  min_freq: 1
+  max_char_len: 12
+  use_franco_normalization: true
+  use_char_features: true
+
+model1:
+  d_model: 64
+  n_heads: 4
+  n_layers: 2
+  d_ff: 128
+  dropout: 0.1
+  norm_first: true
+  epochs: 2
+  batch_size: 16
+  lr: 1.0e-3

@@ -1,0 +1,94 @@
+{
+  "run_name": "smoke_model1",
+  "model_family": "scratch_transformer",
+  "task": "sentiment",
+  "seed": 42,
+  "device": "cuda",
+  "params": {
+    "total_params": 278822,
+    "trainable_params": 278822
+  },
+  "hyperparameters": {
+    "d_model": 64,
+    "n_heads": 4,
+    "n_layers": 2,
+    "d_ff": 128,
+    "dropout": 0.1,
+    "norm_first": true,
+    "pos_encoding": "sinusoidal",
+    "use_franco_normalization": true,
+    "use_char_features": true,
+    "lr": 0.001,
+    "batch_size": 16
+  },
+  "best_epoch": 2,
+  "epochs_ran": 2,
+  "train_wall_sec": 0.37138250000134576,
+  "peak_vram_mb": 97.5888671875,
+  "dev_inference_ms_per_sample": 0.3076600000592104,
+  "dev_metrics": {
+    "macro_f1": 0.23116883116883116,
+    "accuracy": 0.35,
+    "per_class_f1": {
+      "Negative": 0.0,
+      "Neutral": 0.4935064935064935,
+      "Positive": 0.2
+    },
+    "confusion_matrix": [
+      [
+        0,
+        21,
+        0
+      ],
+      [
+        2,
+        19,
+        1
+      ],
+      [
+        0,
+        15,
+        2
+      ]
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "n_examples": 60
+  },
+  "test_metrics": {
+    "macro_f1": 0.23014553014553016,
+    "accuracy": 0.35,
+    "per_class_f1": {
+      "Negative": 0.07692307692307693,
+      "Neutral": 0.5135135135135135,
+      "Positive": 0.1
+    },
+    "confusion_matrix": [
+      [
+        1,
+        19,
+        2
+      ],
+      [
+        2,
+        19,
+        2
+      ],
+      [
+        1,
+        13,
+        1
+      ]
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "n_examples": 60
+  },
+  "checkpoint_dir": "D:\\Semester 7\\NLP\\final project\\checkpoints\\smoke_model1_sentiment_seed42"
+}

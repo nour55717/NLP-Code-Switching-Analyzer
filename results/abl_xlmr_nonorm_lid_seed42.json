@@ -1,0 +1,94 @@
+{
+  "run_name": "abl_xlmr_nonorm",
+  "model_family": "pretrained_encoder",
+  "backbone": "xlm-roberta-base",
+  "task": "lid",
+  "seed": 42,
+  "device": "cuda",
+  "params": {
+    "total_params": 278045955,
+    "trainable_params": 85647363
+  },
+  "hyperparameters": {
+    "model_name": "xlm-roberta-base",
+    "lr": 5e-05,
+    "batch_size": 16,
+    "grad_accum_steps": 1,
+    "dropout": 0.1,
+    "max_len": 96,
+    "use_franco_normalization": false,
+    "fp16": true
+  },
+  "best_epoch": 5,
+  "epochs_ran": 5,
+  "train_wall_sec": 114.8545019000012,
+  "peak_vram_mb": 1562.763671875,
+  "dev_inference_ms_per_sample": 1.6420341747840053,
+  "dev_metrics": {
+    "macro_f1": 0.9358854941104043,
+    "micro_f1": 0.9656687088197896,
+    "accuracy": 0.9656687088197896,
+    "per_class_f1": {
+      "AR": 0.9804118533400301,
+      "EN": 0.9541284403669725,
+      "OTHER_NE": 0.87311618862421
+    },
+    "confusion_matrix": [
+      [
+        6832,
+        10,
+        114
+      ],
+      [
+        26,
+        624,
+        16
+      ],
+      [
+        123,
+        8,
+        898
+      ]
+    ],
+    "labels": [
+      "AR",
+      "EN",
+      "OTHER_NE"
+    ],
+    "n_tokens": 8651
+  },
+  "test_metrics": {
+    "macro_f1": 0.9304348130816619,
+    "micro_f1": 0.9630086313193588,
+    "accuracy": 0.9630086313193588,
+    "per_class_f1": {
+      "AR": 0.9795417975634051,
+      "EN": 0.9420289855072463,
+      "OTHER_NE": 0.8697336561743342
+    },
+    "confusion_matrix": [
+      [
+        6392,
+        19,
+        115
+      ],
+      [
+        12,
+        520,
+        14
+      ],
+      [
+        121,
+        19,
+        898
+      ]
+    ],
+    "labels": [
+      "AR",
+      "EN",
+      "OTHER_NE"
+    ],
+    "n_tokens": 8110
+  },
+  "checkpoint_dir": "D:\\Semester 7\\NLP\\final project\\checkpoints\\abl_xlmr_nonorm_lid_seed42"
+}

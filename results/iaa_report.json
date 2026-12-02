@@ -1,0 +1,11 @@
+{
+  "n_sentences": 360,
+  "n_tokens": 2991,
+  "estimated_franco_tokens": 968,
+  "iaa_overlap_sentences": 100,
+  "iaa_overlap_tokens": 833,
+  "lid_cohen_kappa": 0.9468452435816536,
+  "lid_krippendorff_alpha": 0.9468752031103207,
+  "sentiment_cohen_kappa": 0.9092558983666061,
+  "sentiment_krippendorff_alpha": 0.9096276112624886
+}

@@ -1,0 +1,244 @@
+{
+  "n_total_queries": 18,
+  "n_in_scope": 15,
+  "n_out_of_scope": 3,
+  "retrieval_hit_rate_at_3": 1.0,
+  "in_scope_grounded_rate": 1.0,
+  "oos_abstention_rate": 1.0,
+  "qa_examples": [
+    {
+      "query": "What does the AR language tag cover?",
+      "expected_file": "user_guide.md",
+      "retrieved_files": [
+        "user_guide.md",
+        "user_guide.md",
+        "faq.md"
+      ],
+      "hit_at_3": true,
+      "top_score": 0.5190061926841736,
+      "abstained": false,
+      "answer": "- 1. **Token-Level Language Identification (LID):** Assigns each token one of three tags: [`user_guide.md § Supported Tasks & Outputs`]\n- `AR`** (Arabic — includes Modern Standard Arabic, Egyptian Arabic script, and Franco/Arabizi words) [`user_guide.md § Supported Tasks & Outputs`]\n- What languages does the RAG chatbot support? [`faq.md § What languages does the RAG chatbot support?`]"
+    },
+    {
+      "query": "How does the app handle named entities like Cairo or Netflix?",
+      "expected_file": "user_guide.md",
+      "retrieved_files": [
+        "user_guide.md",
+        "faq.md",
+        "models_and_limitations.md"
+      ],
+      "hit_at_3": true,
+      "top_score": 0.3992213010787964,
+      "abstained": false,
+      "answer": "- `OTHER_NE`** (Named Entities such as `Cairo` or `Netflix`, punctuation, emojis, numbers, and `<USER>` / `<URL>` placeholders) [`user_guide.md § Supported Tasks & Outputs`]\n- Named Entities:** Ambiguous capitalized English words (e.g., brand names that are also common nouns like `Apple` or `Zoom`) can blur the boundary between `EN` and `OTHER_NE`. [`models_and_limitations.md § Known Limitations`]\n- How do I launch the interactive app? [`faq.md § How do I launch the interactive app?`]"
+    },
+    {
+      "query": "Can I upload a CSV or TXT file for batch analysis?",
+      "expected_file": "user_guide.md",
+      "retrieved_files": [
+        "user_guide.md",
+        "faq.md",
+        "user_guide.md"
+      ],
+      "hit_at_3": true,
+      "top_score": 0.4509916305541992,
+      "abstained": false,
+      "answer": "- Batch File Upload (`.txt` or `.csv`):** Upload a plain-text file (one sentence per line) or CSV file with a `text` column to inspect predictions across all lines and download results. [`user_guide.md § Input Modes`]\n- Model Selector & Side-by-Side Comparison:** Choose between **Model 1 (From-Scratch Transformer)**, **Model 2 (Fine-Tuned XLM-RoBERTa / MARBERTv2)**, and **Model 3 (Shared-Encoder Multitask XLM-R)**, or enable **Compare All Models** to view predictions, confidence, and inference latency (ms) side by side. [`user_guide.md § Input Modes`]\n- Single-Sentence / Multi-Line Input:** Enter text directly in the text area (example presets are provided). [`user_guide.md § Input Modes`]"
+    },
+    {
+      "query": "How can I compare Model 1, Model 2, and Model 3 side by side?",
+      "expected_file": "user_guide.md",
+      "retrieved_files": [
+        "models_and_limitations.md",
+        "models_and_limitations.md",
+        "user_guide.md"
+      ],
+      "hit_at_3": true,
+      "top_score": 0.40194928646087646,
+      "abstained": false,
+      "answer": "- Model Selector & Side-by-Side Comparison:** Choose between **Model 1 (From-Scratch Transformer)**, **Model 2 (Fine-Tuned XLM-RoBERTa / MARBERTv2)**, and **Model 3 (Shared-Encoder Multitask XLM-R)**, or enable **Compare All Models** to view predictions, confidence, and inference latency (ms) side by side. [`user_guide.md § Input Modes`]\n- Uses sinusoidal positional encoding, Pre-LN residual connections, word-level vocabulary built on the training split, and a multi-kernel **Char-CNN** feature branch (`kernels=2,3,4`) to handle Franco numerals and OOV tokens. [`models_and_limitations.md § Model Lineup`]\n- 1. **Model 1 — From-Scratch Transformer (`ScratchTransformerModel`): [`models_and_limitations.md § Model Lineup`]"
+    },
+    {
+      "query": "What sentiment labels does the system predict?",
+      "expected_file": "user_guide.md",
+      "retrieved_files": [
+        "models_and_limitations.md",
+        "user_guide.md",
+        "user_guide.md"
+      ],
+      "hit_at_3": true,
+      "top_score": 0.3159235119819641,
+      "abstained": false,
+      "answer": "- Dialect & Script Coverage:** Public training corpora (`CodeMixBench` LinCE `lid_msaea`, `BAEC`, `ArSAS`) contain comparatively fewer spontaneous Franco tokens than Arabic script; Model 1 relies more heavily on the Franco normalizer and Char-CNN for unseen Arabizi forms. [`models_and_limitations.md § Known Limitations`]\n- Sarcasm & Irony:** Sentence-level sentiment may misclassify sarcastic Egyptian expressions that mix positive adjectives with negative context. [`models_and_limitations.md § Known Limitations`]\n- Named Entities:** Ambiguous capitalized English words (e.g., brand names that are also common nouns like `Apple` or `Zoom`) can blur the boundary between `EN` and `OTHER_NE`. [`models_and_limitations.md § Known Limitations`]"
+    },
+    {
+      "query": "How is Model 1 implemented without nn.Transformer?",
+      "expected_file": "models_and_limitations.md",
+      "retrieved_files": [
+        "models_and_limitations.md",
+        "models_and_limitations.md",
+        "faq.md"
+      ],
+      "hit_at_3": true,
+      "top_score": 0.6400752067565918,
+      "abstained": false,
+      "answer": "- Implemented purely from PyTorch primitives (`nn.Linear`, `nn.LayerNorm`, `nn.Embedding`, `torch.matmul`, `softmax`) without `nn.Transformer` or `nn.MultiheadAttention`. [`models_and_limitations.md § Model Lineup`]\n- 1. **Model 1 — From-Scratch Transformer (`ScratchTransformerModel`): [`models_and_limitations.md § Model Lineup`]\n- 2. **Model 2 — Fine-Tuned Multilingual & Arabic Encoders: [`models_and_limitations.md § Model Lineup`]"
+    },
+    {
+      "query": "Why does Model 1 include a Char-CNN branch?",
+      "expected_file": "models_and_limitations.md",
+      "retrieved_files": [
+        "models_and_limitations.md",
+        "models_and_limitations.md",
+        "models_and_limitations.md"
+      ],
+      "hit_at_3": true,
+      "top_score": 0.42936113476753235,
+      "abstained": false,
+      "answer": "- Uses sinusoidal positional encoding, Pre-LN residual connections, word-level vocabulary built on the training split, and a multi-kernel **Char-CNN** feature branch (`kernels=2,3,4`) to handle Franco numerals and OOV tokens. [`models_and_limitations.md § Model Lineup`]\n- 1. **Model 1 — From-Scratch Transformer (`ScratchTransformerModel`): [`models_and_limitations.md § Model Lineup`]\n- Dialect & Script Coverage:** Public training corpora (`CodeMixBench` LinCE `lid_msaea`, `BAEC`, `ArSAS`) contain comparatively fewer spontaneous Franco tokens than Arabic script; Model 1 relies more heavily on the Franco normalizer and Char-CNN for unseen Arabizi forms. [`models_and_limitations.md § Known Limitations`]"
+    },
+    {
+      "query": "Which pretrained backbones are supported in Model 2?",
+      "expected_file": "models_and_limitations.md",
+      "retrieved_files": [
+        "models_and_limitations.md",
+        "models_and_limitations.md",
+        "user_guide.md"
+      ],
+      "hit_at_3": true,
+      "top_score": 0.4775131940841675,
+      "abstained": false,
+      "answer": "- 2. **Model 2 — Fine-Tuned Multilingual & Arabic Encoders: [`models_and_limitations.md § Model Lineup`]\n- Fine-tunes pretrained `xlm-roberta-base`, `UBC-NLP/MARBERTv2`, and `bert-base-multilingual-cased` backbones using first-subword label alignment (`-100` masking on continuation subwords) and mean pooling for sentiment. [`models_and_limitations.md § Model Lineup`]\n- 1. **Model 1 — From-Scratch Transformer (`ScratchTransformerModel`): [`models_and_limitations.md § Model Lineup`]"
+    },
+    {
+      "query": "How does Model 3 train LID and sentiment jointly?",
+      "expected_file": "models_and_limitations.md",
+      "retrieved_files": [
+        "models_and_limitations.md",
+        "models_and_limitations.md",
+        "user_guide.md"
+      ],
+      "hit_at_3": true,
+      "top_score": 0.3135939836502075,
+      "abstained": false,
+      "answer": "- Uses one shared `xlm-roberta-base` backbone with two task heads (LID + sentiment) trained jointly via proportional task batch sampling and either fixed or homoscedastic uncertainty loss weighting. [`models_and_limitations.md § Model Lineup`]\n- Separate checkpoints are trained for token-level LID and sentence-level sentiment. [`models_and_limitations.md § Model Lineup`]\n- Dialect & Script Coverage:** Public training corpora (`CodeMixBench` LinCE `lid_msaea`, `BAEC`, `ArSAS`) contain comparatively fewer spontaneous Franco tokens than Arabic script; Model 1 relies more heavily on the Franco normalizer and Char-CNN for unseen Arabizi forms. [`models_and_limitations.md § Known Limitations`]"
+    },
+    {
+      "query": "What are the main limitations of the system?",
+      "expected_file": "models_and_limitations.md",
+      "retrieved_files": [
+        "models_and_limitations.md",
+        "models_and_limitations.md",
+        "models_and_limitations.md"
+      ],
+      "hit_at_3": true,
+      "top_score": 0.4532826542854309,
+      "abstained": false,
+      "answer": "- Models, Architecture & Limitations (`docs/app_docs/models_and_limitations.md`) [`models_and_limitations.md § Models, Architecture & Limitations (`docs/app_docs/models_and_limitations.md`)`]"
+    },
+    {
+      "query": "How do I launch the Streamlit web application?",
+      "expected_file": "faq.md",
+      "retrieved_files": [
+        "faq.md",
+        "user_guide.md",
+        "user_guide.md"
+      ],
+      "hit_at_3": true,
+      "top_score": 0.5923482179641724,
+      "abstained": false,
+      "answer": "- How do I launch the interactive app? [`faq.md § How do I launch the interactive app?`]\n- Run `make app` or `python -m streamlit run src/app/streamlit_app.py` from the repository root after running training (or `make smoke` for a quick Model 1 checkpoint). [`faq.md § How do I launch the interactive app?`]\n- The **Cross-Lingual Code-Switching Analyzer** is an interactive NLP web application built with Streamlit that analyzes mixed Arabic-script, Franco/Arabizi (e.g., `3ayez`, `7aga`, `gamda`), and English social-media text in real time. [`user_guide.md § Overview`]"
+    },
+    {
+      "query": "What happens if a model checkpoint file is missing?",
+      "expected_file": "faq.md",
+      "retrieved_files": [
+        "faq.md",
+        "models_and_limitations.md",
+        "faq.md"
+      ],
+      "hit_at_3": true,
+      "top_score": 0.6431620121002197,
+      "abstained": false,
+      "answer": "- What happens if a checkpoint is missing? [`faq.md § What happens if a checkpoint is missing?`]\n- The app displays a clear warning badge telling you which checkpoint folder is missing (`checkpoints/.../best.pt`) and instructs you to run `make train_all` or `make smoke`. It never displays fake or hard-coded predictions. [`faq.md § What happens if a checkpoint is missing?`]\n- The chatbot indexes all markdown files inside `docs/app_docs/` using multilingual sentence embeddings (`paraphrase-multilingual-MiniLM-L12-v2`) stored in a **FAISS** inner-product index. When you ask a question, it retrieves the top-$k$ chunks, displays similarity scores and source filenames, and synthesizes an answer strictly grounded in the retrieved text. If the maximum similarity falls below the confidence threshold (`0.26`), it explicitly replies that the answer is **not in the documentation**. [`faq.md § How does the Documentation RAG Chatbot work?`]"
+    },
+    {
+      "query": "Why are English words like movie not transliterated to Arabic?",
+      "expected_file": "faq.md",
+      "retrieved_files": [
+        "faq.md",
+        "models_and_limitations.md",
+        "user_guide.md"
+      ],
+      "hit_at_3": true,
+      "top_score": 0.6210262775421143,
+      "abstained": false,
+      "answer": "- The normalizer includes an **English guard list** and a **pure-number check** so English words (`movie`, `amazing`) and standalone numbers (`2024`) are not corrupted into Arabic script, while true Franco words (`3ayez`, `gamda`, `gedaaaan`) are transliterated to Arabic script (`عايز`, `جامده`, `جدا`). [`faq.md § Why does the normalizer keep words like \"movie\" or \"2024\" unchanged?`]\n- Why does the normalizer keep words like \"movie\" or \"2024\" unchanged? [`faq.md § Why does the normalizer keep words like \"movie\" or \"2024\" unchanged?`]\n- Named Entities:** Ambiguous capitalized English words (e.g., brand names that are also common nouns like `Apple` or `Zoom`) can blur the boundary between `EN` and `OTHER_NE`. [`models_and_limitations.md § Known Limitations`]"
+    },
+    {
+      "query": "How does the documentation RAG chatbot retrieve and verify answers?",
+      "expected_file": "faq.md",
+      "retrieved_files": [
+        "faq.md",
+        "faq.md",
+        "user_guide.md"
+      ],
+      "hit_at_3": true,
+      "top_score": 0.6951860785484314,
+      "abstained": false,
+      "answer": "- How does the Documentation RAG Chatbot work? [`faq.md § How does the Documentation RAG Chatbot work?`]\n- The chatbot indexes all markdown files inside `docs/app_docs/` using multilingual sentence embeddings (`paraphrase-multilingual-MiniLM-L12-v2`) stored in a **FAISS** inner-product index. When you ask a question, it retrieves the top-$k$ chunks, displays similarity scores and source filenames, and synthesizes an answer strictly grounded in the retrieved text. If the maximum similarity falls below the confidence threshold (`0.26`), it explicitly replies that the answer is **not in the documentation**. [`faq.md § How does the Documentation RAG Chatbot work?`]\n- What languages does the RAG chatbot support? [`faq.md § What languages does the RAG chatbot support?`]"
+    },
+    {
+      "query": "ما هي اللغات التي يدعمها الشات بوت؟",
+      "expected_file": "faq.md",
+      "retrieved_files": [
+        "user_guide.md",
+        "faq.md",
+        "models_and_limitations.md"
+      ],
+      "hit_at_3": true,
+      "top_score": 0.4995136857032776,
+      "abstained": false,
+      "answer": "- Supported Tasks & Outputs [`user_guide.md § Supported Tasks & Outputs`]\n- 1. **Token-Level Language Identification (LID):** Assigns each token one of three tags: [`user_guide.md § Supported Tasks & Outputs`]\n- `AR`** (Arabic — includes Modern Standard Arabic, Egyptian Arabic script, and Franco/Arabizi words) [`user_guide.md § Supported Tasks & Outputs`]"
+    },
+    {
+      "query": "What is the weather forecast in Tokyo tomorrow?",
+      "expected_file": null,
+      "retrieved_files": [
+        "user_guide.md",
+        "faq.md",
+        "faq.md"
+      ],
+      "hit_at_3": null,
+      "top_score": 0.08800050616264343,
+      "abstained": true,
+      "answer": "This question is not covered in the application documentation (top retrieval similarity=0.088 < threshold=0.26)."
+    },
+    {
+      "query": "Who won the 2022 FIFA World Cup final?",
+      "expected_file": null,
+      "retrieved_files": [
+        "faq.md",
+        "models_and_limitations.md",
+        "user_guide.md"
+      ],
+      "hit_at_3": null,
+      "top_score": 0.07614780962467194,
+      "abstained": true,
+      "answer": "This question is not covered in the application documentation (top retrieval similarity=0.076 < threshold=0.26)."
+    },
+    {
+      "query": "How do I bake a chocolate cake from scratch?",
+      "expected_file": null,
+      "retrieved_files": [
+        "faq.md",
+        "faq.md",
+        "user_guide.md"
+      ],
+      "hit_at_3": null,
+      "top_score": 0.15662068128585815,
+      "abstained": true,
+      "answer": "This question is not covered in the application documentation (top retrieval similarity=0.157 < threshold=0.26)."
+    }
+  ]
+}

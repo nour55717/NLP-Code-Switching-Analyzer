@@ -1,0 +1,100 @@
+{
+  "run_name": "hparam_m3_1.5_1.0",
+  "model_family": "multitask_encoder",
+  "backbone": "xlm-roberta-base",
+  "seed": 42,
+  "device": "cuda",
+  "params": {
+    "total_params": 278048262,
+    "trainable_params": 85649670
+  },
+  "hyperparameters": {
+    "model_name": "xlm-roberta-base",
+    "loss_weighting": "fixed",
+    "lambda_lid": 1.5,
+    "lambda_sent": 1.0,
+    "sampling_strategy": "proportional",
+    "lr": 3e-05,
+    "batch_size": 16,
+    "grad_accum_steps": 1,
+    "dropout": 0.15,
+    "use_franco_normalization": true
+  },
+  "learned_task_weights": {
+    "eff_weight_lid": 1.5,
+    "eff_weight_sent": 1.0
+  },
+  "best_epoch": 2,
+  "epochs_ran": 2,
+  "train_wall_sec": 144.53878679999616,
+  "peak_vram_mb": 1402.4765625,
+  "dev_inference_ms_per_sample": 1.4519528355077516,
+  "dev_lid_metrics": {
+    "macro_f1": 0.8957243183544602,
+    "micro_f1": 0.9445150849612761,
+    "accuracy": 0.9445150849612761,
+    "per_class_f1": {
+      "AR": 0.9691362486447416,
+      "EN": 0.9117199391171994,
+      "OTHER_NE": 0.8063167673014399
+    },
+    "confusion_matrix": [
+      [
+        6704,
+        24,
+        228
+      ],
+      [
+        39,
+        599,
+        28
+      ],
+      [
+        136,
+        25,
+        868
+      ]
+    ],
+    "labels": [
+      "AR",
+      "EN",
+      "OTHER_NE"
+    ],
+    "n_tokens": 8651
+  },
+  "dev_sent_metrics": {
+    "macro_f1": 0.7918433666201524,
+    "accuracy": 0.8055077452667814,
+    "per_class_f1": {
+      "Negative": 0.8470982142857143,
+      "Neutral": 0.828798185941043,
+      "Positive": 0.6996336996336996
+    },
+    "confusion_matrix": [
+      [
+        759,
+        75,
+        83
+      ],
+      [
+        49,
+        731,
+        79
+      ],
+      [
+        67,
+        99,
+        382
+      ]
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "n_examples": 2324
+  },
+  "test_lid_metrics": {},
+  "test_sent_metrics": {},
+  "checkpoint_dir": "D:\\Semester 7\\NLP\\final project\\checkpoints\\hparam_m3_1.5_1.0_seed42"
+}

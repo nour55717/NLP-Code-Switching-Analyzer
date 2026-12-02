@@ -1,0 +1,64 @@
+{
+  "trials": [
+    {
+      "model": "model1_lid",
+      "hp": {
+        "d_model": 128,
+        "n_heads": 4,
+        "n_layers": 2,
+        "d_ff": 256,
+        "lr": 0.0005,
+        "dropout": 0.2
+      },
+      "dev_macro_f1": 0.8285912150811585
+    },
+    {
+      "model": "model1_lid",
+      "hp": {
+        "d_model": 192,
+        "n_heads": 6,
+        "n_layers": 3,
+        "d_ff": 512,
+        "lr": 0.0005,
+        "dropout": 0.2
+      },
+      "dev_macro_f1": 0.8198828353112159
+    },
+    {
+      "model": "model1_lid",
+      "hp": {
+        "d_model": 192,
+        "n_heads": 6,
+        "n_layers": 3,
+        "d_ff": 512,
+        "lr": 0.0003,
+        "dropout": 0.3
+      },
+      "dev_macro_f1": 0.7945379250733332
+    },
+    {
+      "model": "model1_lid",
+      "hp": {
+        "d_model": 256,
+        "n_heads": 8,
+        "n_layers": 4,
+        "d_ff": 512,
+        "lr": 0.0003,
+        "dropout": 0.2
+      },
+      "dev_macro_f1": 0.817606199009398
+    }
+  ],
+  "best_m1": {
+    "model": "model1_lid",
+    "hp": {
+      "d_model": 128,
+      "n_heads": 4,
+      "n_layers": 2,
+      "d_ff": 256,
+      "lr": 0.0005,
+      "dropout": 0.2
+    },
+    "dev_macro_f1": 0.8285912150811585
+  }
+}

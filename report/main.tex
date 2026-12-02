@@ -1,0 +1,61 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{hyperref}
+
+\title{Cross-Lingual Code-Switching Analyzer: Language Identification, Franco-Arabic Normalization, and Sentiment Analysis}
+\author{Team NLP Final Project (Option 1)}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Social media communication across the Arab world frequently mixes Modern Standard Arabic (MSA), Egyptian dialectal Arabic, Franco/Arabizi (Latin script with embedded numerals such as \textit{3ayez} and \textit{7aga}), and English within the same utterance. We present a complete Cross-Lingual Code-Switching Analyzer performing token-level Language Identification (LID), Franco-to-Arabic script normalization with strict token alignment, and sentence-level sentiment analysis. We implement and compare three modeling paradigms over three random seeds: (1) a Transformer encoder and decoder built strictly from PyTorch tensor primitives with an optional Char-CNN branch, (2) fine-tuned multilingual and Arabic encoders (XLM-RoBERTa, MARBERTv2, mBERT), and (3) a shared-encoder multitask model with fixed and homoscedastic uncertainty loss weighting. We further evaluate controlled 2$\times$2 ablations, switch-point and script error analyses, an out-of-domain dual-annotated benchmark, an interactive Streamlit application, a FAISS-grounded documentation RAG assistant, zero-shot transfer to Hindi--English and Spanish--English, and synthetic code-switching robustness curves.
+\end{abstract}
+
+\section{Introduction}
+Code-switched social media poses severe challenges for standard NLP pipelines: whitespace vocabularies suffer high out-of-vocabulary (OOV) rates on non-standard Franco spellings, pretrained Arabic tokenizers fragment Latinized dialect words, and sentiment signals depend heavily on elongation, emojis, and dialectal negation (\textit{msh kwayes}). Our system addresses all three subtasks jointly on mixed Arabic--Franco--English text while enforcing strict experimental discipline (dev-only tuning, zero test leakage, and automated metric consistency).
+
+\section{Dataset Description}
+Because the official LinCE archive host (\texttt{ritual.uh.edu}) timed out during Phase 0 verification, we use the Apache-2.0 \texttt{CodeMixBench} mirror of LinCE \texttt{lid\_msaea} (1,116 sentences; MSA vs.\ Egyptian Arabic) combined with the Bangor Arabic--English Code-Switching corpus (\texttt{BAEC}, 2,321 cleaned sentence segments across 194 Facebook posts) for unified token-level LID (\texttt{AR}, \texttt{EN}, \texttt{OTHER\_NE}). For downstream 3-class sentiment (\texttt{Negative}, \texttt{Neutral}, \texttt{Positive}), we use \texttt{arbml/ArSAS} (18,590 cleaned tweets after dropping 1,219 \texttt{Mixed} and 88 duplicate rows). For Franco normalization evaluation and lexicon construction, we use \texttt{arbml/Arabizi\_Transliteration} (19,690 unique pairs split 80/10/10). Finally, we curate a 360-sentence anonymized Arabic--Franco--English out-of-domain dataset with 100 dual-annotated overlapping sentences for inter-annotator agreement.
+
+\section{Data Preprocessing and Normalization}
+Preprocessing is task-aware: URLs and mentions become \texttt{<URL>} and \texttt{<USER>}, casing is preserved for named-entity recognition, emojis and sentiment punctuation are retained, elongation is capped at two repeated characters, and Arabic orthographic normalization (alef, alef-maqsura, tatweel, diacritics) is configurable. Our Franco/Arabizi normalizer combines a verified Egyptian dialect core lexicon, a training-split lexicon from \texttt{Arabizi\_Transliteration}, a phonetic-skeleton candidate ranker, and context-aware rule-based transliteration with an English guard list so tokens like \textit{movie} remain untouched.
+
+\section{Model Architectures}
+Figure~\ref{fig:arch} illustrates our three architectures. Model~1 implements scaled dot-product attention, multi-head splitting/merging, sinusoidal positional encoding, Pre-LN residual encoder blocks, a full causal/cross-attention decoder, and a multi-kernel Char-CNN branch using only PyTorch primitives. Model~2 fine-tunes XLM-R, MARBERTv2, and mBERT using first-subword alignment (\texttt{-100} masking). Model~3 shares one XLM-R backbone across LID and sentiment heads via proportional task sampling.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{../figures/architecture_diagrams.png}
+\caption{Architectures of Model 1 (From-Scratch), Model 2 (Fine-Tuned Pretrained), and Model 3 (Multitask).}
+\label{fig:arch}
+\end{figure}
+
+\section{Model Training}
+All models use AdamW, linear warmup + decay, gradient clipping (1.0), class-weighted cross-entropy computed from the training split only, and early stopping on dev macro-F1. Hyperparameters were selected strictly on dev before running 3 fixed seeds (42, 123, 2024).
+
+\section{Model Evaluation and Ablations}
+Tables~\ref{tab:master}--\ref{tab:fertility} (auto-generated from \texttt{results/*.json}) report test results, normalizer Exact-Match/CER, 2$\times$2 ablations, and tokenizer fertility.
+
+\input{generated_tables.tex}
+
+\section{Model Comparison}
+Pretrained encoders substantially outperform the from-scratch Transformer due to large-scale multilingual/dialect pretraining, whereas Model~1 offers much faster inference and ~10$\times$ fewer parameters. Char-CNN + Franco normalization provide complementary gains for Model~1 on unseen Arabizi forms.
+
+\section{Conclusion}
+We delivered an end-to-end, reproducible Cross-Lingual Code-Switching Analyzer spanning from-scratch Transformer fundamentals, multilingual fine-tuning, multitask transfer, interactive deployment, grounded RAG documentation assistance, and cross-lingual robustness studies.
+
+\section{Interactive Application and Documentation RAG System (Bonus)}
+We built a Streamlit application (\texttt{src/app/streamlit\_app.py}) wired directly to saved checkpoints with single-text and batch CSV/TXT input, side-by-side model comparison, latency reporting, and a FAISS + \texttt{paraphrase-multilingual-MiniLM-L12-v2} RAG tab grounded strictly in \texttt{docs/app\_docs/} with out-of-scope abstention.
+
+\section{Research Extensions (Bonus)}
+We evaluated zero-shot transfer from Arabic--English to LinCE Hindi--English and Spanish--English, measured LID degradation across synthetic switching ratios (0\%--50\%), and released our anonymized 360-sentence OOD dataset with formal guidelines and IAA scores.
+
+\section*{AI-Tool Use Declaration}
+Generative AI coding and writing assistants were used as pair-programming tools to accelerate repository scaffolding, unit-test drafting, and LaTeX formatting/proofreading. All architectural decisions, experimental runs, data annotations, and analyses were executed, verified, and reviewed by the team; all reported metrics are generated directly from logged experimental runs (\texttt{results/*.json}).
+
+\end{document}

@@ -1,0 +1,62 @@
+{
+  "run_name": "hparam_xlmr_lr5e-05",
+  "model_family": "pretrained_encoder",
+  "backbone": "xlm-roberta-base",
+  "task": "lid",
+  "seed": 42,
+  "device": "cuda",
+  "params": {
+    "total_params": 278045955,
+    "trainable_params": 85647363
+  },
+  "hyperparameters": {
+    "model_name": "xlm-roberta-base",
+    "lr": 5e-05,
+    "batch_size": 16,
+    "grad_accum_steps": 1,
+    "dropout": 0.1,
+    "max_len": 96,
+    "use_franco_normalization": true,
+    "fp16": true
+  },
+  "best_epoch": 3,
+  "epochs_ran": 3,
+  "train_wall_sec": 209.89572839999164,
+  "peak_vram_mb": 1562.76416015625,
+  "dev_inference_ms_per_sample": 2.4890017475609585,
+  "dev_metrics": {
+    "macro_f1": 0.928586278675692,
+    "micro_f1": 0.9622009016298694,
+    "accuracy": 0.9622009016298694,
+    "per_class_f1": {
+      "AR": 0.9784028126569563,
+      "EN": 0.9429657794676806,
+      "OTHER_NE": 0.864390243902439
+    },
+    "confusion_matrix": [
+      [
+        6818,
+        17,
+        121
+      ],
+      [
+        32,
+        620,
+        14
+      ],
+      [
+        131,
+        12,
+        886
+      ]
+    ],
+    "labels": [
+      "AR",
+      "EN",
+      "OTHER_NE"
+    ],
+    "n_tokens": 8651
+  },
+  "test_metrics": {},
+  "checkpoint_dir": "D:\\Semester 7\\NLP\\final project\\checkpoints\\hparam_xlmr_lr5e-05_lid_seed42"
+}

@@ -1,0 +1,30 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw & Licensed Datasets (never commit raw/licensed downloads; use scripts to fetch)
+data/raw/
+data/processed/
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/self_annotated/
+
+# Model Checkpoints & Vector Stores (large binaries)
+checkpoints/
+.hf_cache/
+*.pt
+*.pth
+*.safetensors
+*.bin
+runs/
+rag_index/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

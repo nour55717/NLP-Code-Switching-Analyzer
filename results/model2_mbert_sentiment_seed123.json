@@ -1,0 +1,92 @@
+{
+  "run_name": "model2_mbert",
+  "model_family": "pretrained_encoder",
+  "backbone": "bert-base-multilingual-cased",
+  "task": "sentiment",
+  "seed": 123,
+  "device": "cuda",
+  "params": {
+    "total_params": 177855747,
+    "trainable_params": 85647363
+  },
+  "hyperparameters": {
+    "model_name": "bert-base-multilingual-cased",
+    "lr": 5e-05,
+    "batch_size": 16,
+    "grad_accum_steps": 1,
+    "dropout": 0.1,
+    "max_len": 72,
+    "use_franco_normalization": true,
+    "fp16": true
+  },
+  "best_epoch": 3,
+  "epochs_ran": 3,
+  "train_wall_sec": 149.10937130000093,
+  "peak_vram_mb": 1214.6943359375,
+  "dev_inference_ms_per_sample": 1.4379680292559034,
+  "dev_metrics": {
+    "macro_f1": 0.7684370821016784,
+    "accuracy": 0.7839931153184165,
+    "per_class_f1": {
+      "Negative": 0.8243243243243243,
+      "Neutral": 0.8149386845039019,
+      "Positive": 0.6660482374768089
+    },
+    "confusion_matrix": [
+      [
+        732,
+        91,
+        94
+      ],
+      [
+        51,
+        731,
+        77
+      ],
+      [
+        76,
+        113,
+        359
+      ]
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "n_examples": 2324
+  },
+  "test_metrics": {
+    "macro_f1": 0.7639754256361412,
+    "accuracy": 0.7788296041308089,
+    "per_class_f1": {
+      "Negative": 0.8159203980099502,
+      "Neutral": 0.8111808328579578,
+      "Positive": 0.6648250460405156
+    },
+    "confusion_matrix": [
+      [
+        738,
+        79,
+        101
+      ],
+      [
+        71,
+        711,
+        77
+      ],
+      [
+        82,
+        104,
+        361
+      ]
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "n_examples": 2324
+  },
+  "checkpoint_dir": "D:\\Semester 7\\NLP\\final project\\checkpoints\\model2_mbert_sentiment_seed123"
+}

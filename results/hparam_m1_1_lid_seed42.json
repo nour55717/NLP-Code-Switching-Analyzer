@@ -1,0 +1,64 @@
+{
+  "run_name": "hparam_m1_1",
+  "model_family": "scratch_transformer",
+  "task": "lid",
+  "seed": 42,
+  "device": "cuda",
+  "params": {
+    "total_params": 2454982,
+    "trainable_params": 2454982
+  },
+  "hyperparameters": {
+    "d_model": 192,
+    "n_heads": 6,
+    "n_layers": 3,
+    "d_ff": 512,
+    "dropout": 0.2,
+    "norm_first": true,
+    "pos_encoding": "sinusoidal",
+    "use_franco_normalization": true,
+    "use_char_features": true,
+    "lr": 0.0005,
+    "batch_size": 32
+  },
+  "best_epoch": 10,
+  "epochs_ran": 10,
+  "train_wall_sec": 25.5966488999984,
+  "peak_vram_mb": 305.388671875,
+  "dev_inference_ms_per_sample": 0.5051652427019045,
+  "dev_metrics": {
+    "macro_f1": 0.8198828353112159,
+    "micro_f1": 0.9016298693792625,
+    "accuracy": 0.9016298693792625,
+    "per_class_f1": {
+      "AR": 0.9434921557234166,
+      "EN": 0.8454810495626822,
+      "OTHER_NE": 0.6706753006475485
+    },
+    "confusion_matrix": [
+      [
+        6495,
+        81,
+        380
+      ],
+      [
+        58,
+        580,
+        28
+      ],
+      [
+        259,
+        45,
+        725
+      ]
+    ],
+    "labels": [
+      "AR",
+      "EN",
+      "OTHER_NE"
+    ],
+    "n_tokens": 8651
+  },
+  "test_metrics": {},
+  "checkpoint_dir": "D:\\Semester 7\\NLP\\final project\\checkpoints\\hparam_m1_1_lid_seed42"
+}

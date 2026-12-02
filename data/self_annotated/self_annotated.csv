@@ -1,0 +1,361 @@
+id,text,tokens,lid_tags,sentiment
+self_0194,el course ده 7elwa awi and super clean,el course ده 7elwa awi and super clean,AR EN AR AR AR EN EN EN,Positive
+self_0188,el match بتاع Ahly وحش awi and total waste <URL>,el match بتاع Ahly وحش awi and total waste <URL>,AR EN AR OTHER_NE AR AR EN EN EN OTHER_NE,Negative
+self_0281,quick question : el train arrives fe Ramses at 9,quick question : el train arrives fe Ramses at 9,EN EN OTHER_NE AR EN EN AR OTHER_NE EN OTHER_NE,Neutral
+self_0016,<USER> el service fe Cairo loved every minute wallahi,<USER> el service fe Cairo loved every minute wallahi,OTHER_NE AR EN AR OTHER_NE EN EN EN AR,Positive
+self_0081,el concert بتاع Amr 5alas زهقت from this bug,el concert بتاع Amr 5alas زهقت from this bug,AR EN AR OTHER_NE AR AR EN EN EN,Negative
+self_0095,el exam بتاع NLP worst experience embare7 !!,el exam بتاع NLP worst experience embare7 !!,AR EN AR OTHER_NE EN EN AR OTHER_NE,Negative
+self_0195,el course ده كويس gedaaaan ya3ny 🔥,el course ده كويس gedaaaan ya3ny 🔥,AR EN AR AR AR AR OTHER_NE,Positive
+self_0271,لو سمحتوا where can I download el dataset ?,لو سمحتوا where can I download el dataset ?,AR AR EN EN EN EN AR EN OTHER_NE,Neutral
+self_0105,el weather fe Alexandria 5alas زهقت from this bug,el weather fe Alexandria 5alas زهقت from this bug,AR EN AR OTHER_NE AR AR EN EN EN,Negative
+self_0306,tab ya3ny 3andena lab section تاني tomorrow,tab ya3ny 3andena lab section تاني tomorrow,AR AR AR EN EN AR EN,Neutral
+self_0286,quick question : check <URL> 3ashan el details,quick question : check <URL> 3ashan el details,EN EN OTHER_NE EN OTHER_NE AR AR EN,Neutral
+self_0002,el movie 7elwa awi and super clean,el movie 7elwa awi and super clean,AR EN AR AR EN EN EN,Positive
+self_0163,el project مع el team was so boring w ta3ban,el project مع el team was so boring w ta3ban,AR EN AR AR EN EN EN EN AR AR,Negative
+self_0025,el lecture elnaharda was amazing begad !,el lecture elnaharda was amazing begad !,AR EN AR EN EN AR OTHER_NE,Positive
+self_0142,el laptop el gdeed mesh fahem anything والله 💔,el laptop el gdeed mesh fahem anything والله 💔,AR EN AR AR AR AR EN AR OTHER_NE,Negative
+self_0114,el food hina msh kwayes khales 😡,el food hina msh kwayes khales 😡,AR EN AR AR AR AR OTHER_NE,Negative
+self_0309,tab ya3ny في session online el sa3a 8,tab ya3ny في session online el sa3a 8,AR AR AR EN EN AR AR OTHER_NE,Neutral
+self_0266,لو سمحتوا حد 3aref when el deadline ?,لو سمحتوا حد 3aref when el deadline ?,AR AR AR AR EN AR EN OTHER_NE,Neutral
+self_0241,"fyi , el meeting at 5 pm on Zoom","fyi , el meeting at 5 pm on Zoom",EN OTHER_NE AR EN EN OTHER_NE EN EN OTHER_NE,Neutral
+self_0055,el update el gdeed was so boring w ta3ban,el update el gdeed was so boring w ta3ban,AR EN AR AR EN EN EN AR AR,Negative
+self_0165,el project مع el team 5alas زهقت from this bug <URL>,el project مع el team 5alas زهقت from this bug <URL>,AR EN AR AR EN AR AR EN EN EN OTHER_NE,Negative
+self_0005,el movie ممتاز literally 10/10,el movie ممتاز literally 10/10,AR EN AR EN OTHER_NE,Positive
+self_0156,el project مع el team كانت gamda gedan 😍,el project مع el team كانت gamda gedan 😍,AR EN AR AR EN AR AR AR OTHER_NE,Positive
+self_0167,el project مع el team worst experience embare7 !!,el project مع el team worst experience embare7 !!,AR EN AR AR EN EN EN AR OTHER_NE,Negative
+self_0268,لو سمحتوا momken send el slides لو سمحت,لو سمحتوا momken send el slides لو سمحت,AR AR AR EN AR EN AR AR,Neutral
+self_0092,el exam بتاع NLP وحش awi and total waste,el exam بتاع NLP وحش awi and total waste,AR EN AR OTHER_NE AR AR EN EN EN,Negative
+self_0260,ya gama3a delwa2ty bn3mel run l el script,ya gama3a delwa2ty bn3mel run l el script,AR AR AR AR EN AR AR EN,Neutral
+self_0039,el coffee de كويس gedaaaan ya3ny 🔥,el coffee de كويس gedaaaan ya3ny 🔥,AR EN AR AR AR AR OTHER_NE,Positive
+self_0151,el episode على Netflix was so boring w ta3ban,el episode على Netflix was so boring w ta3ban,AR EN AR OTHER_NE EN EN EN AR AR,Negative
+self_0297,please note : في session online el sa3a 8,please note : في session online el sa3a 8,EN EN OTHER_NE AR EN EN AR AR OTHER_NE,Neutral
+self_0008,el movie وحش awi and total waste,el movie وحش awi and total waste,AR EN AR AR EN EN EN,Negative
+self_0086,el exam بتاع NLP 7elwa awi and super clean,el exam بتاع NLP 7elwa awi and super clean,AR EN AR OTHER_NE AR AR EN EN EN,Positive
+self_0320,sabah el kheir delwa2ty bn3mel run l el script,sabah el kheir delwa2ty bn3mel run l el script,AR AR AR AR AR EN AR AR EN,Neutral
+self_0061,el app bt3na was amazing begad !,el app bt3na was amazing begad !,AR EN AR EN EN AR OTHER_NE,Positive
+self_0116,el food hina وحش awi and total waste,el food hina وحش awi and total waste,AR EN AR AR AR EN EN EN,Negative
+self_0046,el coffee de mesh fahem anything والله 💔 <URL>,el coffee de mesh fahem anything والله 💔 <URL>,AR EN AR AR AR EN AR OTHER_NE OTHER_NE,Negative
+self_0041,<USER> el coffee de ممتاز literally 10/10,<USER> el coffee de ممتاز literally 10/10,OTHER_NE AR EN AR AR EN OTHER_NE,Positive
+self_0019,el service fe Cairo was so boring w ta3ban <URL>,el service fe Cairo was so boring w ta3ban <URL>,AR EN AR OTHER_NE EN EN EN AR AR OTHER_NE,Negative
+self_0185,el match بتاع Ahly ممتاز literally 10/10,el match بتاع Ahly ممتاز literally 10/10,AR EN AR OTHER_NE AR EN OTHER_NE,Positive
+self_0191,el match بتاع Ahly worst experience embare7 !!,el match بتاع Ahly worst experience embare7 !!,AR EN AR OTHER_NE EN EN AR OTHER_NE,Negative
+self_0319,sabah el kheir where can I download el dataset ?,sabah el kheir where can I download el dataset ?,AR AR AR EN EN EN EN AR EN OTHER_NE,Neutral
+self_0302,tab ya3ny حد 3aref when el deadline ?,tab ya3ny حد 3aref when el deadline ?,AR AR AR AR EN AR EN OTHER_NE,Neutral
+self_0069,el app bt3na 5alas زهقت from this bug,el app bt3na 5alas زهقت from this bug,AR EN AR AR AR EN EN EN,Negative
+self_0293,please note : el train arrives fe Ramses at 9,please note : el train arrives fe Ramses at 9,EN EN OTHER_NE AR EN EN AR OTHER_NE EN OTHER_NE,Neutral
+self_0132,el laptop el gdeed كانت gamda gedan 😍,el laptop el gdeed كانت gamda gedan 😍,AR EN AR AR AR AR AR OTHER_NE,Positive
+self_0123,el internet fe el beit كويس gedaaaan ya3ny 🔥,el internet fe el beit كويس gedaaaan ya3ny 🔥,AR EN AR AR AR AR AR AR OTHER_NE,Positive
+self_0118,el food hina mesh fahem anything والله 💔,el food hina mesh fahem anything والله 💔,AR EN AR AR AR EN AR OTHER_NE,Negative
+self_0262,ya gama3a check <URL> 3ashan el details,ya gama3a check <URL> 3ashan el details,AR AR EN OTHER_NE AR AR EN,Neutral
+self_0003,<USER> el movie كويس gedaaaan ya3ny 🔥,<USER> el movie كويس gedaaaan ya3ny 🔥,OTHER_NE AR EN AR AR AR OTHER_NE,Positive
+self_0326,"guys , حد 3aref when el deadline ?","guys , حد 3aref when el deadline ?",EN OTHER_NE AR AR EN AR EN OTHER_NE,Neutral
+self_0198,el course ده msh kwayes khales 😡,el course ده msh kwayes khales 😡,AR EN AR AR AR AR OTHER_NE,Negative
+self_0246,"fyi , 3andena lab section تاني tomorrow","fyi , 3andena lab section تاني tomorrow",EN OTHER_NE AR EN EN AR EN,Neutral
+self_0166,el project مع el team mesh fahem anything والله 💔 <URL>,el project مع el team mesh fahem anything والله 💔 <URL>,AR EN AR AR EN AR AR EN AR OTHER_NE OTHER_NE,Negative
+self_0252,ya gama3a ana 3ayez check el schedule bokra,ya gama3a ana 3ayez check el schedule bokra,AR AR AR AR EN AR EN AR,Neutral
+self_0357,reminder : في session online el sa3a 8,reminder : في session online el sa3a 8,EN OTHER_NE AR EN EN AR AR OTHER_NE,Neutral
+self_0285,quick question : في session online el sa3a 8,quick question : في session online el sa3a 8,EN EN OTHER_NE AR EN EN AR AR OTHER_NE,Neutral
+self_0108,el food hina كانت gamda gedan 😍,el food hina كانت gamda gedan 😍,AR EN AR AR AR AR OTHER_NE,Positive
+self_0212,el traffic على el me7war وحش awi and total waste,el traffic على el me7war وحش awi and total waste,AR EN AR AR AR AR AR EN EN EN,Negative
+self_0074,el concert بتاع Amr 7elwa awi and super clean,el concert بتاع Amr 7elwa awi and super clean,AR EN AR OTHER_NE AR AR EN EN EN,Positive
+self_0341,احنا دلوقتي el train arrives fe Ramses at 9,احنا دلوقتي el train arrives fe Ramses at 9,AR AR AR EN EN AR OTHER_NE EN OTHER_NE,Neutral
+self_0299,please note : <USER> eh el assignment requirements ?,please note : <USER> eh el assignment requirements ?,EN EN OTHER_NE OTHER_NE AR AR EN EN OTHER_NE,Neutral
+self_0014,el service fe Cairo 7elwa awi and super clean,el service fe Cairo 7elwa awi and super clean,AR EN AR OTHER_NE AR AR EN EN EN,Positive
+self_0124,<USER> el internet fe el beit loved every minute wallahi,<USER> el internet fe el beit loved every minute wallahi,OTHER_NE AR EN AR AR AR EN EN EN AR,Positive
+self_0094,el exam بتاع NLP mesh fahem anything والله 💔 <URL>,el exam بتاع NLP mesh fahem anything والله 💔 <URL>,AR EN AR OTHER_NE AR AR EN AR OTHER_NE OTHER_NE,Negative
+self_0010,el movie mesh fahem anything والله 💔 <URL>,el movie mesh fahem anything والله 💔 <URL>,AR EN AR AR EN AR OTHER_NE OTHER_NE,Negative
+self_0112,el food hina loved every minute wallahi,el food hina loved every minute wallahi,AR EN AR EN EN EN AR,Positive
+self_0042,el coffee de msh kwayes khales 😡 <URL>,el coffee de msh kwayes khales 😡 <URL>,AR EN AR AR AR AR OTHER_NE OTHER_NE,Negative
+self_0034,el lecture elnaharda mesh fahem anything والله 💔,el lecture elnaharda mesh fahem anything والله 💔,AR EN AR AR AR EN AR OTHER_NE,Negative
+self_0349,reminder : el meeting at 5 pm on Zoom,reminder : el meeting at 5 pm on Zoom,EN OTHER_NE AR EN EN OTHER_NE EN EN OTHER_NE,Neutral
+self_0036,el coffee de كانت gamda gedan 😍,el coffee de كانت gamda gedan 😍,AR EN AR AR AR AR OTHER_NE,Positive
+self_0243,"fyi , ro7t el university elnaharda el sobh","fyi , ro7t el university elnaharda el sobh",EN OTHER_NE AR AR EN AR AR AR,Neutral
+self_0087,el exam بتاع NLP كويس gedaaaan ya3ny 🔥,el exam بتاع NLP كويس gedaaaan ya3ny 🔥,AR EN AR OTHER_NE AR AR AR OTHER_NE,Positive
+self_0350,reminder : حد 3aref when el deadline ?,reminder : حد 3aref when el deadline ?,EN OTHER_NE AR AR EN AR EN OTHER_NE,Neutral
+self_0030,el lecture elnaharda msh kwayes khales 😡,el lecture elnaharda msh kwayes khales 😡,AR EN AR AR AR AR OTHER_NE,Negative
+self_0247,"fyi , where can I download el dataset ?","fyi , where can I download el dataset ?",EN OTHER_NE EN EN EN EN AR EN OTHER_NE,Neutral
+self_0101,el weather fe Alexandria ممتاز literally 10/10,el weather fe Alexandria ممتاز literally 10/10,AR EN AR OTHER_NE AR EN OTHER_NE,Positive
+self_0327,"guys , ro7t el university elnaharda el sobh","guys , ro7t el university elnaharda el sobh",EN OTHER_NE AR AR EN AR AR AR,Neutral
+self_0162,el project مع el team msh kwayes khales 😡 <URL>,el project مع el team msh kwayes khales 😡 <URL>,AR EN AR AR EN AR AR AR OTHER_NE OTHER_NE,Negative
+self_0033,el lecture elnaharda 5alas زهقت from this bug,el lecture elnaharda 5alas زهقت from this bug,AR EN AR AR AR EN EN EN,Negative
+self_0149,el episode على Netflix ممتاز literally 10/10,el episode على Netflix ممتاز literally 10/10,AR EN AR OTHER_NE AR EN OTHER_NE,Positive
+self_0255,ya gama3a ro7t el university elnaharda el sobh,ya gama3a ro7t el university elnaharda el sobh,AR AR AR AR EN AR AR AR,Neutral
+self_0272,لو سمحتوا delwa2ty bn3mel run l el script,لو سمحتوا delwa2ty bn3mel run l el script,AR AR AR AR EN AR AR EN,Neutral
+self_0290,please note : حد 3aref when el deadline ?,please note : حد 3aref when el deadline ?,EN EN OTHER_NE AR AR EN AR EN OTHER_NE,Neutral
+self_0070,el app bt3na mesh fahem anything والله 💔 <URL>,el app bt3na mesh fahem anything والله 💔 <URL>,AR EN AR AR AR EN AR OTHER_NE OTHER_NE,Negative
+self_0106,el weather fe Alexandria mesh fahem anything والله 💔 <URL>,el weather fe Alexandria mesh fahem anything والله 💔 <URL>,AR EN AR OTHER_NE AR AR EN AR OTHER_NE OTHER_NE,Negative
+self_0064,el app bt3na loved every minute wallahi,el app bt3na loved every minute wallahi,AR EN AR EN EN EN AR,Positive
+self_0239,المطعم in Maadi worst experience embare7 !!,المطعم in Maadi worst experience embare7 !!,AR EN OTHER_NE EN EN AR OTHER_NE,Negative
+self_0245,"fyi , el train arrives fe Ramses at 9","fyi , el train arrives fe Ramses at 9",EN OTHER_NE AR EN EN AR OTHER_NE EN OTHER_NE,Neutral
+self_0254,ya gama3a حد 3aref when el deadline ?,ya gama3a حد 3aref when el deadline ?,AR AR AR AR EN AR EN OTHER_NE,Neutral
+self_0174,el match بتاع Zamalek msh kwayes khales 😡,el match بتاع Zamalek msh kwayes khales 😡,AR EN AR OTHER_NE AR AR AR OTHER_NE,Negative
+self_0332,"guys , delwa2ty bn3mel run l el script","guys , delwa2ty bn3mel run l el script",EN OTHER_NE AR AR EN AR AR EN,Neutral
+self_0238,المطعم in Maadi mesh fahem anything والله 💔,المطعم in Maadi mesh fahem anything والله 💔,AR EN OTHER_NE AR AR EN AR OTHER_NE,Negative
+self_0138,el laptop el gdeed msh kwayes khales 😡,el laptop el gdeed msh kwayes khales 😡,AR EN AR AR AR AR AR OTHER_NE,Negative
+self_0100,<USER> el weather fe Alexandria loved every minute wallahi,<USER> el weather fe Alexandria loved every minute wallahi,OTHER_NE AR EN AR OTHER_NE EN EN EN AR,Positive
+self_0192,<USER> el course ده كانت gamda gedan 😍,<USER> el course ده كانت gamda gedan 😍,OTHER_NE AR EN AR AR AR AR OTHER_NE,Positive
+self_0126,el internet fe el beit msh kwayes khales 😡 <URL>,el internet fe el beit msh kwayes khales 😡 <URL>,AR EN AR AR AR AR AR AR OTHER_NE OTHER_NE,Negative
+self_0015,el service fe Cairo كويس gedaaaan ya3ny 🔥,el service fe Cairo كويس gedaaaan ya3ny 🔥,AR EN AR OTHER_NE AR AR AR OTHER_NE,Positive
+self_0115,el food hina was so boring w ta3ban,el food hina was so boring w ta3ban,AR EN AR EN EN EN AR AR,Negative
+self_0322,sabah el kheir check <URL> 3ashan el details,sabah el kheir check <URL> 3ashan el details,AR AR AR EN OTHER_NE AR AR EN,Neutral
+self_0307,tab ya3ny where can I download el dataset ?,tab ya3ny where can I download el dataset ?,AR AR EN EN EN EN AR EN OTHER_NE,Neutral
+self_0311,tab ya3ny <USER> eh el assignment requirements ?,tab ya3ny <USER> eh el assignment requirements ?,AR AR OTHER_NE AR AR EN EN OTHER_NE,Neutral
+self_0213,el traffic على el me7war 5alas زهقت from this bug,el traffic على el me7war 5alas زهقت from this bug,AR EN AR AR AR AR AR EN EN EN,Negative
+self_0150,el episode على Netflix msh kwayes khales 😡,el episode على Netflix msh kwayes khales 😡,AR EN AR OTHER_NE AR AR AR OTHER_NE,Negative
+self_0277,quick question : el meeting at 5 pm on Zoom,quick question : el meeting at 5 pm on Zoom,EN EN OTHER_NE AR EN EN OTHER_NE EN EN OTHER_NE,Neutral
+self_0294,please note : 3andena lab section تاني tomorrow,please note : 3andena lab section تاني tomorrow,EN EN OTHER_NE AR EN EN AR EN,Neutral
+self_0028,el lecture elnaharda loved every minute wallahi,el lecture elnaharda loved every minute wallahi,AR EN AR EN EN EN AR,Positive
+self_0328,"guys , momken send el slides لو سمحت","guys , momken send el slides لو سمحت",EN OTHER_NE AR EN AR EN AR AR,Neutral
+self_0099,el weather fe Alexandria كويس gedaaaan ya3ny 🔥,el weather fe Alexandria كويس gedaaaan ya3ny 🔥,AR EN AR OTHER_NE AR AR AR OTHER_NE,Positive
+self_0013,<USER> el service fe Cairo was amazing begad !,<USER> el service fe Cairo was amazing begad !,OTHER_NE AR EN AR OTHER_NE EN EN AR OTHER_NE,Positive
+self_0225,الفيلم ده 5alas زهقت from this bug,الفيلم ده 5alas زهقت from this bug,AR AR AR AR EN EN EN,Negative
+self_0096,el weather fe Alexandria كانت gamda gedan 😍,el weather fe Alexandria كانت gamda gedan 😍,AR EN AR OTHER_NE AR AR AR OTHER_NE,Positive
+self_0200,el course ده وحش awi and total waste,el course ده وحش awi and total waste,AR EN AR AR AR EN EN EN,Negative
+self_0205,<USER> el traffic على el me7war was amazing begad !,<USER> el traffic على el me7war was amazing begad !,OTHER_NE AR EN AR AR AR EN EN AR OTHER_NE,Positive
+self_0176,el match بتاع Zamalek وحش awi and total waste <URL>,el match بتاع Zamalek وحش awi and total waste <URL>,AR EN AR OTHER_NE AR AR EN EN EN OTHER_NE,Negative
+self_0256,ya gama3a momken send el slides لو سمحت,ya gama3a momken send el slides لو سمحت,AR AR AR EN AR EN AR AR,Neutral
+self_0187,el match بتاع Ahly was so boring w ta3ban <URL>,el match بتاع Ahly was so boring w ta3ban <URL>,AR EN AR OTHER_NE EN EN EN AR AR OTHER_NE,Negative
+self_0244,"fyi , momken send el slides لو سمحت","fyi , momken send el slides لو سمحت",EN OTHER_NE AR EN AR EN AR AR,Neutral
+self_0063,el app bt3na كويس gedaaaan ya3ny 🔥,el app bt3na كويس gedaaaan ya3ny 🔥,AR EN AR AR AR AR OTHER_NE,Positive
+self_0222,الفيلم ده msh kwayes khales 😡,الفيلم ده msh kwayes khales 😡,AR AR AR AR AR OTHER_NE,Negative
+self_0236,المطعم in Maadi وحش awi and total waste,المطعم in Maadi وحش awi and total waste,AR EN OTHER_NE AR AR EN EN EN,Negative
+self_0331,"guys , where can I download el dataset ?","guys , where can I download el dataset ?",EN OTHER_NE EN EN EN EN AR EN OTHER_NE,Neutral
+self_0024,el lecture elnaharda كانت gamda gedan 😍,el lecture elnaharda كانت gamda gedan 😍,AR EN AR AR AR AR OTHER_NE,Positive
+self_0315,sabah el kheir ro7t el university elnaharda el sobh,sabah el kheir ro7t el university elnaharda el sobh,AR AR AR AR AR EN AR AR AR,Neutral
+self_0177,el match بتاع Zamalek 5alas زهقت from this bug,el match بتاع Zamalek 5alas زهقت from this bug,AR EN AR OTHER_NE AR AR EN EN EN,Negative
+self_0146,el episode على Netflix 7elwa awi and super clean,el episode على Netflix 7elwa awi and super clean,AR EN AR OTHER_NE AR AR EN EN EN,Positive
+self_0207,<USER> el traffic على el me7war كويس gedaaaan ya3ny 🔥,<USER> el traffic على el me7war كويس gedaaaan ya3ny 🔥,OTHER_NE AR EN AR AR AR AR AR AR OTHER_NE,Positive
+self_0242,"fyi , حد 3aref when el deadline ?","fyi , حد 3aref when el deadline ?",EN OTHER_NE AR AR EN AR EN OTHER_NE,Neutral
+self_0280,quick question : momken send el slides لو سمحت,quick question : momken send el slides لو سمحت,EN EN OTHER_NE AR EN AR EN AR AR,Neutral
+self_0143,el laptop el gdeed worst experience embare7 !!,el laptop el gdeed worst experience embare7 !!,AR EN AR AR EN EN AR OTHER_NE,Negative
+self_0062,el app bt3na 7elwa awi and super clean,el app bt3na 7elwa awi and super clean,AR EN AR AR AR EN EN EN,Positive
+self_0193,el course ده was amazing begad !,el course ده was amazing begad !,AR EN AR EN EN AR OTHER_NE,Positive
+self_0233,المطعم in Maadi ممتاز literally 10/10,المطعم in Maadi ممتاز literally 10/10,AR EN OTHER_NE AR EN OTHER_NE,Positive
+self_0334,"guys , check <URL> 3ashan el details","guys , check <URL> 3ashan el details",EN OTHER_NE EN OTHER_NE AR AR EN,Neutral
+self_0204,el traffic على el me7war كانت gamda gedan 😍,el traffic على el me7war كانت gamda gedan 😍,AR EN AR AR AR AR AR AR OTHER_NE,Positive
+self_0338,احنا دلوقتي حد 3aref when el deadline ?,احنا دلوقتي حد 3aref when el deadline ?,AR AR AR AR EN AR EN OTHER_NE,Neutral
+self_0172,el match بتاع Zamalek loved every minute wallahi,el match بتاع Zamalek loved every minute wallahi,AR EN AR OTHER_NE EN EN EN AR,Positive
+self_0060,el app bt3na كانت gamda gedan 😍,el app bt3na كانت gamda gedan 😍,AR EN AR AR AR AR OTHER_NE,Positive
+self_0023,el service fe Cairo worst experience embare7 !! <URL>,el service fe Cairo worst experience embare7 !! <URL>,AR EN AR OTHER_NE EN EN AR OTHER_NE OTHER_NE,Negative
+self_0085,<USER> el exam بتاع NLP was amazing begad !,<USER> el exam بتاع NLP was amazing begad !,OTHER_NE AR EN AR OTHER_NE EN EN AR OTHER_NE,Positive
+self_0131,el internet fe el beit worst experience embare7 !! <URL>,el internet fe el beit worst experience embare7 !! <URL>,AR EN AR AR AR EN EN AR OTHER_NE OTHER_NE,Negative
+self_0072,el concert بتاع Amr كانت gamda gedan 😍,el concert بتاع Amr كانت gamda gedan 😍,AR EN AR OTHER_NE AR AR AR OTHER_NE,Positive
+self_0333,"guys , في session online el sa3a 8","guys , في session online el sa3a 8",EN OTHER_NE AR EN EN AR AR OTHER_NE,Neutral
+self_0043,el coffee de was so boring w ta3ban,el coffee de was so boring w ta3ban,AR EN AR EN EN EN AR AR,Negative
+self_0264,لو سمحتوا ana 3ayez check el schedule bokra,لو سمحتوا ana 3ayez check el schedule bokra,AR AR AR AR EN AR EN AR,Neutral
+self_0199,el course ده was so boring w ta3ban,el course ده was so boring w ta3ban,AR EN AR EN EN EN AR AR,Negative
+self_0310,tab ya3ny check <URL> 3ashan el details,tab ya3ny check <URL> 3ashan el details,AR AR EN OTHER_NE AR AR EN,Neutral
+self_0196,el course ده loved every minute wallahi,el course ده loved every minute wallahi,AR EN AR EN EN EN AR,Positive
+self_0113,<USER> el food hina ممتاز literally 10/10,<USER> el food hina ممتاز literally 10/10,OTHER_NE AR EN AR AR EN OTHER_NE,Positive
+self_0119,el food hina worst experience embare7 !! <URL>,el food hina worst experience embare7 !! <URL>,AR EN AR EN EN AR OTHER_NE OTHER_NE,Negative
+self_0356,reminder : delwa2ty bn3mel run l el script,reminder : delwa2ty bn3mel run l el script,EN OTHER_NE AR AR EN AR AR EN,Neutral
+self_0261,ya gama3a في session online el sa3a 8,ya gama3a في session online el sa3a 8,AR AR AR EN EN AR AR OTHER_NE,Neutral
+self_0182,el match بتاع Ahly 7elwa awi and super clean,el match بتاع Ahly 7elwa awi and super clean,AR EN AR OTHER_NE AR AR EN EN EN,Positive
+self_0314,sabah el kheir حد 3aref when el deadline ?,sabah el kheir حد 3aref when el deadline ?,AR AR AR AR AR EN AR EN OTHER_NE,Neutral
+self_0073,el concert بتاع Amr was amazing begad !,el concert بتاع Amr was amazing begad !,AR EN AR OTHER_NE EN EN AR OTHER_NE,Positive
+self_0158,<USER> el project مع el team 7elwa awi and super clean,<USER> el project مع el team 7elwa awi and super clean,OTHER_NE AR EN AR AR EN AR AR EN EN EN,Positive
+self_0190,el match بتاع Ahly mesh fahem anything والله 💔,el match بتاع Ahly mesh fahem anything والله 💔,AR EN AR OTHER_NE AR AR EN AR OTHER_NE,Negative
+self_0140,el laptop el gdeed وحش awi and total waste,el laptop el gdeed وحش awi and total waste,AR EN AR AR AR AR EN EN EN,Negative
+self_0232,المطعم in Maadi loved every minute wallahi,المطعم in Maadi loved every minute wallahi,AR EN OTHER_NE EN EN EN AR,Positive
+self_0077,el concert بتاع Amr ممتاز literally 10/10,el concert بتاع Amr ممتاز literally 10/10,AR EN AR OTHER_NE AR EN OTHER_NE,Positive
+self_0324,"guys , ana 3ayez check el schedule bokra","guys , ana 3ayez check el schedule bokra",EN OTHER_NE AR AR EN AR EN AR,Neutral
+self_0274,لو سمحتوا check <URL> 3ashan el details,لو سمحتوا check <URL> 3ashan el details,AR AR EN OTHER_NE AR AR EN,Neutral
+self_0044,el coffee de وحش awi and total waste <URL>,el coffee de وحش awi and total waste <URL>,AR EN AR AR AR EN EN EN OTHER_NE,Negative
+self_0300,tab ya3ny ana 3ayez check el schedule bokra,tab ya3ny ana 3ayez check el schedule bokra,AR AR AR AR EN AR EN AR,Neutral
+self_0337,احنا دلوقتي el meeting at 5 pm on Zoom,احنا دلوقتي el meeting at 5 pm on Zoom,AR AR AR EN EN OTHER_NE EN EN OTHER_NE,Neutral
+self_0231,<USER> المطعم in Maadi كويس gedaaaan ya3ny 🔥,<USER> المطعم in Maadi كويس gedaaaan ya3ny 🔥,OTHER_NE AR EN OTHER_NE AR AR AR OTHER_NE,Positive
+self_0032,el lecture elnaharda وحش awi and total waste,el lecture elnaharda وحش awi and total waste,AR EN AR AR AR EN EN EN,Negative
+self_0295,please note : where can I download el dataset ?,please note : where can I download el dataset ?,EN EN OTHER_NE EN EN EN EN AR EN OTHER_NE,Neutral
+self_0321,sabah el kheir في session online el sa3a 8,sabah el kheir في session online el sa3a 8,AR AR AR AR EN EN AR AR OTHER_NE,Neutral
+self_0103,el weather fe Alexandria was so boring w ta3ban,el weather fe Alexandria was so boring w ta3ban,AR EN AR OTHER_NE EN EN EN AR AR,Negative
+self_0263,ya gama3a <USER> eh el assignment requirements ?,ya gama3a <USER> eh el assignment requirements ?,AR AR OTHER_NE AR AR EN EN OTHER_NE,Neutral
+self_0303,tab ya3ny ro7t el university elnaharda el sobh,tab ya3ny ro7t el university elnaharda el sobh,AR AR AR AR EN AR AR AR,Neutral
+self_0180,el match بتاع Ahly كانت gamda gedan 😍,el match بتاع Ahly كانت gamda gedan 😍,AR EN AR OTHER_NE AR AR AR OTHER_NE,Positive
+self_0265,لو سمحتوا el meeting at 5 pm on Zoom,لو سمحتوا el meeting at 5 pm on Zoom,AR AR AR EN EN OTHER_NE EN EN OTHER_NE,Neutral
+self_0129,el internet fe el beit 5alas زهقت from this bug,el internet fe el beit 5alas زهقت from this bug,AR EN AR AR AR AR AR EN EN EN,Negative
+self_0287,quick question : <USER> eh el assignment requirements ?,quick question : <USER> eh el assignment requirements ?,EN EN OTHER_NE OTHER_NE AR AR EN EN OTHER_NE,Neutral
+self_0031,el lecture elnaharda was so boring w ta3ban,el lecture elnaharda was so boring w ta3ban,AR EN AR EN EN EN AR AR,Negative
+self_0169,<USER> el match بتاع Zamalek was amazing begad !,<USER> el match بتاع Zamalek was amazing begad !,OTHER_NE AR EN AR OTHER_NE EN EN AR OTHER_NE,Positive
+self_0347,احنا دلوقتي <USER> eh el assignment requirements ?,احنا دلوقتي <USER> eh el assignment requirements ?,AR AR OTHER_NE AR AR EN EN OTHER_NE,Neutral
+self_0159,<USER> el project مع el team كويس gedaaaan ya3ny 🔥,<USER> el project مع el team كويس gedaaaan ya3ny 🔥,OTHER_NE AR EN AR AR EN AR AR AR OTHER_NE,Positive
+self_0296,please note : delwa2ty bn3mel run l el script,please note : delwa2ty bn3mel run l el script,EN EN OTHER_NE AR AR EN AR AR EN,Neutral
+self_0301,tab ya3ny el meeting at 5 pm on Zoom,tab ya3ny el meeting at 5 pm on Zoom,AR AR AR EN EN OTHER_NE EN EN OTHER_NE,Neutral
+self_0358,reminder : check <URL> 3ashan el details,reminder : check <URL> 3ashan el details,EN OTHER_NE EN OTHER_NE AR AR EN,Neutral
+self_0110,el food hina 7elwa awi and super clean,el food hina 7elwa awi and super clean,AR EN AR AR AR EN EN EN,Positive
+self_0093,el exam بتاع NLP 5alas زهقت from this bug,el exam بتاع NLP 5alas زهقت from this bug,AR EN AR OTHER_NE AR AR EN EN EN,Negative
+self_0050,el update el gdeed 7elwa awi and super clean,el update el gdeed 7elwa awi and super clean,AR EN AR AR AR AR EN EN EN,Positive
+self_0171,el match بتاع Zamalek كويس gedaaaan ya3ny 🔥,el match بتاع Zamalek كويس gedaaaan ya3ny 🔥,AR EN AR OTHER_NE AR AR AR OTHER_NE,Positive
+self_0184,el match بتاع Ahly loved every minute wallahi,el match بتاع Ahly loved every minute wallahi,AR EN AR OTHER_NE EN EN EN AR,Positive
+self_0304,tab ya3ny momken send el slides لو سمحت,tab ya3ny momken send el slides لو سمحت,AR AR AR EN AR EN AR AR,Neutral
+self_0217,الفيلم ده was amazing begad !,الفيلم ده was amazing begad !,AR AR EN EN AR OTHER_NE,Positive
+self_0353,reminder : el train arrives fe Ramses at 9,reminder : el train arrives fe Ramses at 9,EN OTHER_NE AR EN EN AR OTHER_NE EN OTHER_NE,Neutral
+self_0000,el movie كانت gamda gedan 😍,el movie كانت gamda gedan 😍,AR EN AR AR AR OTHER_NE,Positive
+self_0237,المطعم in Maadi 5alas زهقت from this bug <URL>,المطعم in Maadi 5alas زهقت from this bug <URL>,AR EN OTHER_NE AR AR EN EN EN OTHER_NE,Negative
+self_0355,reminder : where can I download el dataset ?,reminder : where can I download el dataset ?,EN OTHER_NE EN EN EN EN AR EN OTHER_NE,Neutral
+self_0011,el movie worst experience embare7 !!,el movie worst experience embare7 !!,AR EN EN EN AR OTHER_NE,Negative
+self_0276,quick question : ana 3ayez check el schedule bokra,quick question : ana 3ayez check el schedule bokra,EN EN OTHER_NE AR AR EN AR EN AR,Neutral
+self_0048,el update el gdeed كانت gamda gedan 😍,el update el gdeed كانت gamda gedan 😍,AR EN AR AR AR AR AR OTHER_NE,Positive
+self_0147,el episode على Netflix كويس gedaaaan ya3ny 🔥,el episode على Netflix كويس gedaaaan ya3ny 🔥,AR EN AR OTHER_NE AR AR AR OTHER_NE,Positive
+self_0098,el weather fe Alexandria 7elwa awi and super clean,el weather fe Alexandria 7elwa awi and super clean,AR EN AR OTHER_NE AR AR EN EN EN,Positive
+self_0359,reminder : <USER> eh el assignment requirements ?,reminder : <USER> eh el assignment requirements ?,EN OTHER_NE OTHER_NE AR AR EN EN OTHER_NE,Neutral
+self_0227,الفيلم ده worst experience embare7 !!,الفيلم ده worst experience embare7 !!,AR AR EN EN AR OTHER_NE,Negative
+self_0155,el episode على Netflix worst experience embare7 !! <URL>,el episode على Netflix worst experience embare7 !! <URL>,AR EN AR OTHER_NE EN EN AR OTHER_NE OTHER_NE,Negative
+self_0206,el traffic على el me7war 7elwa awi and super clean,el traffic على el me7war 7elwa awi and super clean,AR EN AR AR AR AR AR EN EN EN,Positive
+self_0323,sabah el kheir <USER> eh el assignment requirements ?,sabah el kheir <USER> eh el assignment requirements ?,AR AR AR OTHER_NE AR AR EN EN OTHER_NE,Neutral
+self_0253,ya gama3a el meeting at 5 pm on Zoom,ya gama3a el meeting at 5 pm on Zoom,AR AR AR EN EN OTHER_NE EN EN OTHER_NE,Neutral
+self_0273,لو سمحتوا في session online el sa3a 8,لو سمحتوا في session online el sa3a 8,AR AR AR EN EN AR AR OTHER_NE,Neutral
+self_0088,<USER> el exam بتاع NLP loved every minute wallahi,<USER> el exam بتاع NLP loved every minute wallahi,OTHER_NE AR EN AR OTHER_NE EN EN EN AR,Positive
+self_0111,el food hina كويس gedaaaan ya3ny 🔥,el food hina كويس gedaaaan ya3ny 🔥,AR EN AR AR AR AR OTHER_NE,Positive
+self_0152,el episode على Netflix وحش awi and total waste,el episode على Netflix وحش awi and total waste,AR EN AR OTHER_NE AR AR EN EN EN,Negative
+self_0251,"fyi , <USER> eh el assignment requirements ?","fyi , <USER> eh el assignment requirements ?",EN OTHER_NE OTHER_NE AR AR EN EN OTHER_NE,Neutral
+self_0248,"fyi , delwa2ty bn3mel run l el script","fyi , delwa2ty bn3mel run l el script",EN OTHER_NE AR AR EN AR AR EN,Neutral
+self_0329,"guys , el train arrives fe Ramses at 9","guys , el train arrives fe Ramses at 9",EN OTHER_NE AR EN EN AR OTHER_NE EN OTHER_NE,Neutral
+self_0148,<USER> el episode على Netflix loved every minute wallahi,<USER> el episode على Netflix loved every minute wallahi,OTHER_NE AR EN AR OTHER_NE EN EN EN AR,Positive
+self_0045,el coffee de 5alas زهقت from this bug <URL>,el coffee de 5alas زهقت from this bug <URL>,AR EN AR AR AR EN EN EN OTHER_NE,Negative
+self_0291,please note : ro7t el university elnaharda el sobh,please note : ro7t el university elnaharda el sobh,EN EN OTHER_NE AR AR EN AR AR AR,Neutral
+self_0029,el lecture elnaharda ممتاز literally 10/10,el lecture elnaharda ممتاز literally 10/10,AR EN AR AR EN OTHER_NE,Positive
+self_0007,el movie was so boring w ta3ban <URL>,el movie was so boring w ta3ban <URL>,AR EN EN EN EN AR AR OTHER_NE,Negative
+self_0229,المطعم in Maadi was amazing begad !,المطعم in Maadi was amazing begad !,AR EN OTHER_NE EN EN AR OTHER_NE,Positive
+self_0137,el laptop el gdeed ممتاز literally 10/10,el laptop el gdeed ممتاز literally 10/10,AR EN AR AR AR EN OTHER_NE,Positive
+self_0215,el traffic على el me7war worst experience embare7 !!,el traffic على el me7war worst experience embare7 !!,AR EN AR AR AR EN EN AR OTHER_NE,Negative
+self_0173,el match بتاع Zamalek ممتاز literally 10/10,el match بتاع Zamalek ممتاز literally 10/10,AR EN AR OTHER_NE AR EN OTHER_NE,Positive
+self_0230,<USER> المطعم in Maadi 7elwa awi and super clean,<USER> المطعم in Maadi 7elwa awi and super clean,OTHER_NE AR EN OTHER_NE AR AR EN EN EN,Positive
+self_0130,el internet fe el beit mesh fahem anything والله 💔,el internet fe el beit mesh fahem anything والله 💔,AR EN AR AR AR AR AR EN AR OTHER_NE,Negative
+self_0164,el project مع el team وحش awi and total waste,el project مع el team وحش awi and total waste,AR EN AR AR EN AR AR EN EN EN,Negative
+self_0240,"fyi , ana 3ayez check el schedule bokra","fyi , ana 3ayez check el schedule bokra",EN OTHER_NE AR AR EN AR EN AR,Neutral
+self_0228,<USER> المطعم in Maadi كانت gamda gedan 😍,<USER> المطعم in Maadi كانت gamda gedan 😍,OTHER_NE AR EN OTHER_NE AR AR AR OTHER_NE,Positive
+self_0197,<USER> el course ده ممتاز literally 10/10,<USER> el course ده ممتاز literally 10/10,OTHER_NE AR EN AR AR EN OTHER_NE,Positive
+self_0017,el service fe Cairo ممتاز literally 10/10,el service fe Cairo ممتاز literally 10/10,AR EN AR OTHER_NE AR EN OTHER_NE,Positive
+self_0221,الفيلم ده ممتاز literally 10/10,الفيلم ده ممتاز literally 10/10,AR AR AR EN OTHER_NE,Positive
+self_0071,el app bt3na worst experience embare7 !!,el app bt3na worst experience embare7 !!,AR EN AR EN EN AR OTHER_NE,Negative
+self_0084,el exam بتاع NLP كانت gamda gedan 😍,el exam بتاع NLP كانت gamda gedan 😍,AR EN AR OTHER_NE AR AR AR OTHER_NE,Positive
+self_0102,el weather fe Alexandria msh kwayes khales 😡,el weather fe Alexandria msh kwayes khales 😡,AR EN AR OTHER_NE AR AR AR OTHER_NE,Negative
+self_0049,el update el gdeed was amazing begad !,el update el gdeed was amazing begad !,AR EN AR AR EN EN AR OTHER_NE,Positive
+self_0168,<USER> el match بتاع Zamalek كانت gamda gedan 😍,<USER> el match بتاع Zamalek كانت gamda gedan 😍,OTHER_NE AR EN AR OTHER_NE AR AR AR OTHER_NE,Positive
+self_0006,el movie msh kwayes khales 😡,el movie msh kwayes khales 😡,AR EN AR AR AR OTHER_NE,Negative
+self_0284,quick question : delwa2ty bn3mel run l el script,quick question : delwa2ty bn3mel run l el script,EN EN OTHER_NE AR AR EN AR AR EN,Neutral
+self_0058,el update el gdeed mesh fahem anything والله 💔 <URL>,el update el gdeed mesh fahem anything والله 💔 <URL>,AR EN AR AR AR AR EN AR OTHER_NE OTHER_NE,Negative
+self_0249,"fyi , في session online el sa3a 8","fyi , في session online el sa3a 8",EN OTHER_NE AR EN EN AR AR OTHER_NE,Neutral
+self_0203,el course ده worst experience embare7 !! <URL>,el course ده worst experience embare7 !! <URL>,AR EN AR EN EN AR OTHER_NE OTHER_NE,Negative
+self_0257,ya gama3a el train arrives fe Ramses at 9,ya gama3a el train arrives fe Ramses at 9,AR AR AR EN EN AR OTHER_NE EN OTHER_NE,Neutral
+self_0078,el concert بتاع Amr msh kwayes khales 😡,el concert بتاع Amr msh kwayes khales 😡,AR EN AR OTHER_NE AR AR AR OTHER_NE,Negative
+self_0089,<USER> el exam بتاع NLP ممتاز literally 10/10,<USER> el exam بتاع NLP ممتاز literally 10/10,OTHER_NE AR EN AR OTHER_NE AR EN OTHER_NE,Positive
+self_0117,el food hina 5alas زهقت from this bug,el food hina 5alas زهقت from this bug,AR EN AR AR AR EN EN EN,Negative
+self_0235,المطعم in Maadi was so boring w ta3ban <URL>,المطعم in Maadi was so boring w ta3ban <URL>,AR EN OTHER_NE EN EN EN AR AR OTHER_NE,Negative
+self_0209,el traffic على el me7war ممتاز literally 10/10,el traffic على el me7war ممتاز literally 10/10,AR EN AR AR AR AR EN OTHER_NE,Positive
+self_0335,"guys , <USER> eh el assignment requirements ?","guys , <USER> eh el assignment requirements ?",EN OTHER_NE OTHER_NE AR AR EN EN OTHER_NE,Neutral
+self_0056,el update el gdeed وحش awi and total waste <URL>,el update el gdeed وحش awi and total waste <URL>,AR EN AR AR AR AR EN EN EN OTHER_NE,Negative
+self_0120,el internet fe el beit كانت gamda gedan 😍,el internet fe el beit كانت gamda gedan 😍,AR EN AR AR AR AR AR AR OTHER_NE,Positive
+self_0219,الفيلم ده كويس gedaaaan ya3ny 🔥,الفيلم ده كويس gedaaaan ya3ny 🔥,AR AR AR AR AR OTHER_NE,Positive
+self_0009,el movie 5alas زهقت from this bug <URL>,el movie 5alas زهقت from this bug <URL>,AR EN AR AR EN EN EN OTHER_NE,Negative
+self_0223,الفيلم ده was so boring w ta3ban,الفيلم ده was so boring w ta3ban,AR AR EN EN EN AR AR,Negative
+self_0097,el weather fe Alexandria was amazing begad !,el weather fe Alexandria was amazing begad !,AR EN AR OTHER_NE EN EN AR OTHER_NE,Positive
+self_0027,<USER> el lecture elnaharda كويس gedaaaan ya3ny 🔥,<USER> el lecture elnaharda كويس gedaaaan ya3ny 🔥,OTHER_NE AR EN AR AR AR AR OTHER_NE,Positive
+self_0179,el match بتاع Zamalek worst experience embare7 !!,el match بتاع Zamalek worst experience embare7 !!,AR EN AR OTHER_NE EN EN AR OTHER_NE,Negative
+self_0201,el course ده 5alas زهقت from this bug,el course ده 5alas زهقت from this bug,AR EN AR AR AR EN EN EN,Negative
+self_0040,el coffee de loved every minute wallahi,el coffee de loved every minute wallahi,AR EN AR EN EN EN AR,Positive
+self_0136,<USER> el laptop el gdeed loved every minute wallahi,<USER> el laptop el gdeed loved every minute wallahi,OTHER_NE AR EN AR AR EN EN EN AR,Positive
+self_0269,لو سمحتوا el train arrives fe Ramses at 9,لو سمحتوا el train arrives fe Ramses at 9,AR AR AR EN EN AR OTHER_NE EN OTHER_NE,Neutral
+self_0210,el traffic على el me7war msh kwayes khales 😡,el traffic على el me7war msh kwayes khales 😡,AR EN AR AR AR AR AR AR OTHER_NE,Negative
+self_0292,please note : momken send el slides لو سمحت,please note : momken send el slides لو سمحت,EN EN OTHER_NE AR EN AR EN AR AR,Neutral
+self_0091,el exam بتاع NLP was so boring w ta3ban,el exam بتاع NLP was so boring w ta3ban,AR EN AR OTHER_NE EN EN EN AR AR,Negative
+self_0012,<USER> el service fe Cairo كانت gamda gedan 😍,<USER> el service fe Cairo كانت gamda gedan 😍,OTHER_NE AR EN AR OTHER_NE AR AR AR OTHER_NE,Positive
+self_0211,el traffic على el me7war was so boring w ta3ban,el traffic على el me7war was so boring w ta3ban,AR EN AR AR AR EN EN EN AR AR,Negative
+self_0090,el exam بتاع NLP msh kwayes khales 😡 <URL>,el exam بتاع NLP msh kwayes khales 😡 <URL>,AR EN AR OTHER_NE AR AR AR OTHER_NE OTHER_NE,Negative
+self_0083,el concert بتاع Amr worst experience embare7 !!,el concert بتاع Amr worst experience embare7 !!,AR EN AR OTHER_NE EN EN AR OTHER_NE,Negative
+self_0121,el internet fe el beit was amazing begad !,el internet fe el beit was amazing begad !,AR EN AR AR AR EN EN AR OTHER_NE,Positive
+self_0308,tab ya3ny delwa2ty bn3mel run l el script,tab ya3ny delwa2ty bn3mel run l el script,AR AR AR AR EN AR AR EN,Neutral
+self_0208,el traffic على el me7war loved every minute wallahi,el traffic على el me7war loved every minute wallahi,AR EN AR AR AR EN EN EN AR,Positive
+self_0181,el match بتاع Ahly was amazing begad !,el match بتاع Ahly was amazing begad !,AR EN AR OTHER_NE EN EN AR OTHER_NE,Positive
+self_0052,el update el gdeed loved every minute wallahi,el update el gdeed loved every minute wallahi,AR EN AR AR EN EN EN AR,Positive
+self_0127,el internet fe el beit was so boring w ta3ban,el internet fe el beit was so boring w ta3ban,AR EN AR AR AR EN EN EN AR AR,Negative
+self_0305,tab ya3ny el train arrives fe Ramses at 9,tab ya3ny el train arrives fe Ramses at 9,AR AR AR EN EN AR OTHER_NE EN OTHER_NE,Neutral
+self_0183,<USER> el match بتاع Ahly كويس gedaaaan ya3ny 🔥,<USER> el match بتاع Ahly كويس gedaaaan ya3ny 🔥,OTHER_NE AR EN AR OTHER_NE AR AR AR OTHER_NE,Positive
+self_0020,el service fe Cairo وحش awi and total waste,el service fe Cairo وحش awi and total waste,AR EN AR OTHER_NE AR AR EN EN EN,Negative
+self_0186,el match بتاع Ahly msh kwayes khales 😡,el match بتاع Ahly msh kwayes khales 😡,AR EN AR OTHER_NE AR AR AR OTHER_NE,Negative
+self_0157,el project مع el team was amazing begad !,el project مع el team was amazing begad !,AR EN AR AR EN EN EN AR OTHER_NE,Positive
+self_0021,el service fe Cairo 5alas زهقت from this bug,el service fe Cairo 5alas زهقت from this bug,AR EN AR OTHER_NE AR AR EN EN EN,Negative
+self_0065,el app bt3na ممتاز literally 10/10,el app bt3na ممتاز literally 10/10,AR EN AR AR EN OTHER_NE,Positive
+self_0220,الفيلم ده loved every minute wallahi,الفيلم ده loved every minute wallahi,AR AR EN EN EN AR,Positive
+self_0075,el concert بتاع Amr كويس gedaaaan ya3ny 🔥,el concert بتاع Amr كويس gedaaaan ya3ny 🔥,AR EN AR OTHER_NE AR AR AR OTHER_NE,Positive
+self_0325,"guys , el meeting at 5 pm on Zoom","guys , el meeting at 5 pm on Zoom",EN OTHER_NE AR EN EN OTHER_NE EN EN OTHER_NE,Neutral
+self_0018,el service fe Cairo msh kwayes khales 😡,el service fe Cairo msh kwayes khales 😡,AR EN AR OTHER_NE AR AR AR OTHER_NE,Negative
+self_0279,quick question : ro7t el university elnaharda el sobh,quick question : ro7t el university elnaharda el sobh,EN EN OTHER_NE AR AR EN AR AR AR,Neutral
+self_0076,el concert بتاع Amr loved every minute wallahi,el concert بتاع Amr loved every minute wallahi,AR EN AR OTHER_NE EN EN EN AR,Positive
+self_0038,el coffee de 7elwa awi and super clean,el coffee de 7elwa awi and super clean,AR EN AR AR AR EN EN EN,Positive
+self_0057,el update el gdeed 5alas زهقت from this bug,el update el gdeed 5alas زهقت from this bug,AR EN AR AR AR AR EN EN EN,Negative
+self_0317,sabah el kheir el train arrives fe Ramses at 9,sabah el kheir el train arrives fe Ramses at 9,AR AR AR AR EN EN AR OTHER_NE EN OTHER_NE,Neutral
+self_0218,<USER> الفيلم ده 7elwa awi and super clean,<USER> الفيلم ده 7elwa awi and super clean,OTHER_NE AR AR AR AR EN EN EN,Positive
+self_0282,quick question : 3andena lab section تاني tomorrow,quick question : 3andena lab section تاني tomorrow,EN EN OTHER_NE AR EN EN AR EN,Neutral
+self_0226,الفيلم ده mesh fahem anything والله 💔,الفيلم ده mesh fahem anything والله 💔,AR AR AR AR EN AR OTHER_NE,Negative
+self_0082,el concert بتاع Amr mesh fahem anything والله 💔,el concert بتاع Amr mesh fahem anything والله 💔,AR EN AR OTHER_NE AR AR EN AR OTHER_NE,Negative
+self_0134,<USER> el laptop el gdeed 7elwa awi and super clean,<USER> el laptop el gdeed 7elwa awi and super clean,OTHER_NE AR EN AR AR AR AR EN EN EN,Positive
+self_0066,el app bt3na msh kwayes khales 😡 <URL>,el app bt3na msh kwayes khales 😡 <URL>,AR EN AR AR AR AR OTHER_NE OTHER_NE,Negative
+self_0170,el match بتاع Zamalek 7elwa awi and super clean,el match بتاع Zamalek 7elwa awi and super clean,AR EN AR OTHER_NE AR AR EN EN EN,Positive
+self_0001,<USER> el movie was amazing begad !,<USER> el movie was amazing begad !,OTHER_NE AR EN EN EN AR OTHER_NE,Positive
+self_0022,el service fe Cairo mesh fahem anything والله 💔,el service fe Cairo mesh fahem anything والله 💔,AR EN AR OTHER_NE AR AR EN AR OTHER_NE,Negative
+self_0141,el laptop el gdeed 5alas زهقت from this bug,el laptop el gdeed 5alas زهقت from this bug,AR EN AR AR AR AR EN EN EN,Negative
+self_0216,الفيلم ده كانت gamda gedan 😍,الفيلم ده كانت gamda gedan 😍,AR AR AR AR AR OTHER_NE,Positive
+self_0047,el coffee de worst experience embare7 !!,el coffee de worst experience embare7 !!,AR EN AR EN EN AR OTHER_NE,Negative
+self_0026,<USER> el lecture elnaharda 7elwa awi and super clean,<USER> el lecture elnaharda 7elwa awi and super clean,OTHER_NE AR EN AR AR AR EN EN EN,Positive
+self_0128,el internet fe el beit وحش awi and total waste,el internet fe el beit وحش awi and total waste,AR EN AR AR AR AR AR EN EN EN,Negative
+self_0250,"fyi , check <URL> 3ashan el details","fyi , check <URL> 3ashan el details",EN OTHER_NE EN OTHER_NE AR AR EN,Neutral
+self_0258,ya gama3a 3andena lab section تاني tomorrow,ya gama3a 3andena lab section تاني tomorrow,AR AR AR EN EN AR EN,Neutral
+self_0312,sabah el kheir ana 3ayez check el schedule bokra,sabah el kheir ana 3ayez check el schedule bokra,AR AR AR AR AR EN AR EN AR,Neutral
+self_0352,reminder : momken send el slides لو سمحت,reminder : momken send el slides لو سمحت,EN OTHER_NE AR EN AR EN AR AR,Neutral
+self_0175,el match بتاع Zamalek was so boring w ta3ban <URL>,el match بتاع Zamalek was so boring w ta3ban <URL>,AR EN AR OTHER_NE EN EN EN AR AR OTHER_NE,Negative
+self_0107,el weather fe Alexandria worst experience embare7 !!,el weather fe Alexandria worst experience embare7 !!,AR EN AR OTHER_NE EN EN AR OTHER_NE,Negative
+self_0144,el episode على Netflix كانت gamda gedan 😍,el episode على Netflix كانت gamda gedan 😍,AR EN AR OTHER_NE AR AR AR OTHER_NE,Positive
+self_0139,el laptop el gdeed was so boring w ta3ban <URL>,el laptop el gdeed was so boring w ta3ban <URL>,AR EN AR AR EN EN EN AR AR OTHER_NE,Negative
+self_0079,el concert بتاع Amr was so boring w ta3ban <URL>,el concert بتاع Amr was so boring w ta3ban <URL>,AR EN AR OTHER_NE EN EN EN AR AR OTHER_NE,Negative
+self_0316,sabah el kheir momken send el slides لو سمحت,sabah el kheir momken send el slides لو سمحت,AR AR AR AR EN AR EN AR AR,Neutral
+self_0054,el update el gdeed msh kwayes khales 😡,el update el gdeed msh kwayes khales 😡,AR EN AR AR AR AR AR OTHER_NE,Negative
+self_0059,el update el gdeed worst experience embare7 !!,el update el gdeed worst experience embare7 !!,AR EN AR AR EN EN AR OTHER_NE,Negative
+self_0344,احنا دلوقتي delwa2ty bn3mel run l el script,احنا دلوقتي delwa2ty bn3mel run l el script,AR AR AR AR EN AR AR EN,Neutral
+self_0068,el app bt3na وحش awi and total waste,el app bt3na وحش awi and total waste,AR EN AR AR AR EN EN EN,Negative
+self_0053,el update el gdeed ممتاز literally 10/10,el update el gdeed ممتاز literally 10/10,AR EN AR AR AR EN OTHER_NE,Positive
+self_0345,احنا دلوقتي في session online el sa3a 8,احنا دلوقتي في session online el sa3a 8,AR AR AR EN EN AR AR OTHER_NE,Neutral
+self_0283,quick question : where can I download el dataset ?,quick question : where can I download el dataset ?,EN EN OTHER_NE EN EN EN EN AR EN OTHER_NE,Neutral
+self_0339,احنا دلوقتي ro7t el university elnaharda el sobh,احنا دلوقتي ro7t el university elnaharda el sobh,AR AR AR AR EN AR AR AR,Neutral
+self_0270,لو سمحتوا 3andena lab section تاني tomorrow,لو سمحتوا 3andena lab section تاني tomorrow,AR AR AR EN EN AR EN,Neutral
+self_0313,sabah el kheir el meeting at 5 pm on Zoom,sabah el kheir el meeting at 5 pm on Zoom,AR AR AR AR EN EN OTHER_NE EN EN OTHER_NE,Neutral
+self_0154,el episode على Netflix mesh fahem anything والله 💔 <URL>,el episode على Netflix mesh fahem anything والله 💔 <URL>,AR EN AR OTHER_NE AR AR EN AR OTHER_NE OTHER_NE,Negative
+self_0278,quick question : حد 3aref when el deadline ?,quick question : حد 3aref when el deadline ?,EN EN OTHER_NE AR AR EN AR EN OTHER_NE,Neutral
+self_0224,الفيلم ده وحش awi and total waste <URL>,الفيلم ده وحش awi and total waste <URL>,AR AR AR AR EN EN EN OTHER_NE,Negative
+self_0080,el concert بتاع Amr وحش awi and total waste,el concert بتاع Amr وحش awi and total waste,AR EN AR OTHER_NE AR AR EN EN EN,Negative
+self_0145,<USER> el episode على Netflix was amazing begad !,<USER> el episode على Netflix was amazing begad !,OTHER_NE AR EN AR OTHER_NE EN EN AR OTHER_NE,Positive
+self_0189,el match بتاع Ahly 5alas زهقت from this bug,el match بتاع Ahly 5alas زهقت from this bug,AR EN AR OTHER_NE AR AR EN EN EN,Negative
+self_0125,el internet fe el beit ممتاز literally 10/10,el internet fe el beit ممتاز literally 10/10,AR EN AR AR AR AR EN OTHER_NE,Positive
+self_0035,el lecture elnaharda worst experience embare7 !!,el lecture elnaharda worst experience embare7 !!,AR EN AR EN EN AR OTHER_NE,Negative
+self_0178,el match بتاع Zamalek mesh fahem anything والله 💔,el match بتاع Zamalek mesh fahem anything والله 💔,AR EN AR OTHER_NE AR AR EN AR OTHER_NE,Negative
+self_0346,احنا دلوقتي check <URL> 3ashan el details,احنا دلوقتي check <URL> 3ashan el details,AR AR EN OTHER_NE AR AR EN,Neutral
+self_0348,reminder : ana 3ayez check el schedule bokra,reminder : ana 3ayez check el schedule bokra,EN OTHER_NE AR AR EN AR EN AR,Neutral
+self_0259,ya gama3a where can I download el dataset ?,ya gama3a where can I download el dataset ?,AR AR EN EN EN EN AR EN OTHER_NE,Neutral
+self_0109,el food hina was amazing begad !,el food hina was amazing begad !,AR EN AR EN EN AR OTHER_NE,Positive
+self_0275,لو سمحتوا <USER> eh el assignment requirements ?,لو سمحتوا <USER> eh el assignment requirements ?,AR AR OTHER_NE AR AR EN EN OTHER_NE,Neutral
+self_0340,احنا دلوقتي momken send el slides لو سمحت,احنا دلوقتي momken send el slides لو سمحت,AR AR AR EN AR EN AR AR,Neutral
+self_0051,<USER> el update el gdeed كويس gedaaaan ya3ny 🔥,<USER> el update el gdeed كويس gedaaaan ya3ny 🔥,OTHER_NE AR EN AR AR AR AR AR OTHER_NE,Positive
+self_0288,please note : ana 3ayez check el schedule bokra,please note : ana 3ayez check el schedule bokra,EN EN OTHER_NE AR AR EN AR EN AR,Neutral
+self_0318,sabah el kheir 3andena lab section تاني tomorrow,sabah el kheir 3andena lab section تاني tomorrow,AR AR AR AR EN EN AR EN,Neutral
+self_0351,reminder : ro7t el university elnaharda el sobh,reminder : ro7t el university elnaharda el sobh,EN OTHER_NE AR AR EN AR AR AR,Neutral
+self_0004,el movie loved every minute wallahi,el movie loved every minute wallahi,AR EN EN EN EN AR,Positive
+self_0037,el coffee de was amazing begad !,el coffee de was amazing begad !,AR EN AR EN EN AR OTHER_NE,Positive
+self_0354,reminder : 3andena lab section تاني tomorrow,reminder : 3andena lab section تاني tomorrow,EN OTHER_NE AR EN EN AR EN,Neutral
+self_0234,المطعم in Maadi msh kwayes khales 😡 <URL>,المطعم in Maadi msh kwayes khales 😡 <URL>,AR EN OTHER_NE AR AR AR OTHER_NE OTHER_NE,Negative
+self_0153,el episode على Netflix 5alas زهقت from this bug,el episode على Netflix 5alas زهقت from this bug,AR EN AR OTHER_NE AR AR EN EN EN,Negative
+self_0330,"guys , 3andena lab section تاني tomorrow","guys , 3andena lab section تاني tomorrow",EN OTHER_NE AR EN EN AR EN,Neutral
+self_0343,احنا دلوقتي where can I download el dataset ?,احنا دلوقتي where can I download el dataset ?,AR AR EN EN EN EN AR EN OTHER_NE,Neutral
+self_0067,el app bt3na was so boring w ta3ban <URL>,el app bt3na was so boring w ta3ban <URL>,AR EN AR EN EN EN AR AR OTHER_NE,Negative
+self_0202,el course ده mesh fahem anything والله 💔,el course ده mesh fahem anything والله 💔,AR EN AR AR AR EN AR OTHER_NE,Negative
+self_0135,el laptop el gdeed كويس gedaaaan ya3ny 🔥,el laptop el gdeed كويس gedaaaan ya3ny 🔥,AR EN AR AR AR AR AR OTHER_NE,Positive
+self_0122,el internet fe el beit 7elwa awi and super clean,el internet fe el beit 7elwa awi and super clean,AR EN AR AR AR AR AR EN EN EN,Positive
+self_0160,<USER> el project مع el team loved every minute wallahi,<USER> el project مع el team loved every minute wallahi,OTHER_NE AR EN AR AR EN EN EN EN AR,Positive
+self_0342,احنا دلوقتي 3andena lab section تاني tomorrow,احنا دلوقتي 3andena lab section تاني tomorrow,AR AR AR EN EN AR EN,Neutral
+self_0104,el weather fe Alexandria وحش awi and total waste,el weather fe Alexandria وحش awi and total waste,AR EN AR OTHER_NE AR AR EN EN EN,Negative
+self_0133,el laptop el gdeed was amazing begad !,el laptop el gdeed was amazing begad !,AR EN AR AR EN EN AR OTHER_NE,Positive
+self_0161,el project مع el team ممتاز literally 10/10,el project مع el team ممتاز literally 10/10,AR EN AR AR EN AR EN OTHER_NE,Positive
+self_0267,لو سمحتوا ro7t el university elnaharda el sobh,لو سمحتوا ro7t el university elnaharda el sobh,AR AR AR AR EN AR AR AR,Neutral
+self_0289,please note : el meeting at 5 pm on Zoom,please note : el meeting at 5 pm on Zoom,EN EN OTHER_NE AR EN EN OTHER_NE EN EN OTHER_NE,Neutral
+self_0298,please note : check <URL> 3ashan el details,please note : check <URL> 3ashan el details,EN EN OTHER_NE EN OTHER_NE AR AR EN,Neutral
+self_0336,احنا دلوقتي ana 3ayez check el schedule bokra,احنا دلوقتي ana 3ayez check el schedule bokra,AR AR AR AR EN AR EN AR,Neutral
+self_0214,el traffic على el me7war mesh fahem anything والله 💔,el traffic على el me7war mesh fahem anything والله 💔,AR EN AR AR AR AR AR EN AR OTHER_NE,Negative

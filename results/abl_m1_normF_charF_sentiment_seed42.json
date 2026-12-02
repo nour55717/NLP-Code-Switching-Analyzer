@@ -1,0 +1,94 @@
+{
+  "run_name": "abl_m1_normF_charF",
+  "model_family": "scratch_transformer",
+  "task": "sentiment",
+  "seed": 42,
+  "device": "cuda",
+  "params": {
+    "total_params": 2941574,
+    "trainable_params": 2941574
+  },
+  "hyperparameters": {
+    "d_model": 128,
+    "n_heads": 4,
+    "n_layers": 2,
+    "d_ff": 256,
+    "dropout": 0.2,
+    "norm_first": true,
+    "pos_encoding": "sinusoidal",
+    "use_franco_normalization": false,
+    "use_char_features": false,
+    "lr": 0.0005,
+    "batch_size": 32
+  },
+  "best_epoch": 14,
+  "epochs_ran": 18,
+  "train_wall_sec": 85.1005845000036,
+  "peak_vram_mb": 167.53125,
+  "dev_inference_ms_per_sample": 0.11074483648241897,
+  "dev_metrics": {
+    "macro_f1": 0.751853257432005,
+    "accuracy": 0.7676419965576592,
+    "per_class_f1": {
+      "Negative": 0.8096774193548387,
+      "Neutral": 0.7988235294117647,
+      "Positive": 0.6470588235294118
+    },
+    "confusion_matrix": [
+      [
+        753,
+        72,
+        92
+      ],
+      [
+        84,
+        679,
+        96
+      ],
+      [
+        106,
+        90,
+        352
+      ]
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "n_examples": 2324
+  },
+  "test_metrics": {
+    "macro_f1": 0.7481284600646599,
+    "accuracy": 0.7654905335628227,
+    "per_class_f1": {
+      "Negative": 0.8152400835073069,
+      "Neutral": 0.7863554757630161,
+      "Positive": 0.6427898209236569
+    },
+    "confusion_matrix": [
+      [
+        781,
+        64,
+        73
+      ],
+      [
+        102,
+        657,
+        100
+      ],
+      [
+        115,
+        91,
+        341
+      ]
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "n_examples": 2324
+  },
+  "checkpoint_dir": "D:\\Semester 7\\NLP\\final project\\checkpoints\\abl_m1_normF_charF_sentiment_seed42"
+}

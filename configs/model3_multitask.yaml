@@ -1,0 +1,28 @@
+# Experiment configuration: Model 3 (Shared-Encoder Multitask Model)
+experiment_name: model3_multitask
+seeds: [42, 123, 2024]
+
+backbone: xlm-roberta-base
+
+data:
+  max_len: 128
+  use_franco_normalization: true
+  sampling_strategy: proportional # alternating | proportional
+
+model:
+  loss_weighting: fixed           # fixed | uncertainty
+  lambda_lid: 1.0
+  lambda_sent: 1.0
+  dropout: 0.15
+
+training:
+  epochs: 5
+  batch_size: 8
+  grad_accum_steps: 2
+  fp16: true
+  lr: 3.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  grad_clip: 1.0
+  patience: 2
+  class_weighted_loss: true

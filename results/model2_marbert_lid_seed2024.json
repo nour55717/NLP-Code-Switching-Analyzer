@@ -1,0 +1,94 @@
+{
+  "run_name": "model2_marbert",
+  "model_family": "pretrained_encoder",
+  "backbone": "UBC-NLP/MARBERTv2",
+  "task": "lid",
+  "seed": 2024,
+  "device": "cuda",
+  "params": {
+    "total_params": 162843651,
+    "trainable_params": 85647363
+  },
+  "hyperparameters": {
+    "model_name": "UBC-NLP/MARBERTv2",
+    "lr": 5e-05,
+    "batch_size": 16,
+    "grad_accum_steps": 1,
+    "dropout": 0.1,
+    "max_len": 96,
+    "use_franco_normalization": true,
+    "fp16": true
+  },
+  "best_epoch": 4,
+  "epochs_ran": 5,
+  "train_wall_sec": 102.9611920999887,
+  "peak_vram_mb": 1341.515625,
+  "dev_inference_ms_per_sample": 1.296335533973354,
+  "dev_metrics": {
+    "macro_f1": 0.9424562170045419,
+    "micro_f1": 0.9694832967287019,
+    "accuracy": 0.9694832967287019,
+    "per_class_f1": {
+      "AR": 0.9828661552799484,
+      "EN": 0.962178517397882,
+      "OTHER_NE": 0.8823239783357951
+    },
+    "confusion_matrix": [
+      [
+        6855,
+        9,
+        92
+      ],
+      [
+        16,
+        636,
+        14
+      ],
+      [
+        122,
+        11,
+        896
+      ]
+    ],
+    "labels": [
+      "AR",
+      "EN",
+      "OTHER_NE"
+    ],
+    "n_tokens": 8651
+  },
+  "test_metrics": {
+    "macro_f1": 0.9370932244350181,
+    "micro_f1": 0.9684340320591862,
+    "accuracy": 0.9684340320591862,
+    "per_class_f1": {
+      "AR": 0.9832427882776035,
+      "EN": 0.936986301369863,
+      "OTHER_NE": 0.8910505836575876
+    },
+    "confusion_matrix": [
+      [
+        6425,
+        10,
+        91
+      ],
+      [
+        22,
+        513,
+        11
+      ],
+      [
+        96,
+        26,
+        916
+      ]
+    ],
+    "labels": [
+      "AR",
+      "EN",
+      "OTHER_NE"
+    ],
+    "n_tokens": 8110
+  },
+  "checkpoint_dir": "D:\\Semester 7\\NLP\\final project\\checkpoints\\model2_marbert_lid_seed2024"
+}

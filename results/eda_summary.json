@@ -1,0 +1,230 @@
+{
+  "dataset_summary": {
+    "cleaning_reports": [
+      {
+        "dataset_name": "lince_msaea",
+        "raw_rows": 1116,
+        "missing_or_empty": 0,
+        "malformed_rows": 0,
+        "duplicate_rows": 0,
+        "clean_rows": 1116,
+        "notes": "Checked token-label length alignment, empty tokens, and exact duplicates."
+      },
+      {
+        "dataset_name": "baec",
+        "raw_rows": 194,
+        "missing_or_empty": 0,
+        "malformed_rows": 5,
+        "duplicate_rows": 78,
+        "clean_rows": 2321,
+        "notes": "Split 194 Facebook posts into <=80-token sentences; xml_recover_warnings=5; unexpected XML tags=[]."
+      },
+      {
+        "dataset_name": "lince_hineng",
+        "raw_rows": 744,
+        "missing_or_empty": 0,
+        "malformed_rows": 0,
+        "duplicate_rows": 0,
+        "clean_rows": 744,
+        "notes": "Checked token-label length alignment, empty tokens, and exact duplicates."
+      },
+      {
+        "dataset_name": "lince_spaeng",
+        "raw_rows": 3332,
+        "missing_or_empty": 0,
+        "malformed_rows": 0,
+        "duplicate_rows": 8,
+        "clean_rows": 3324,
+        "notes": "Checked token-label length alignment, empty tokens, and exact duplicates."
+      },
+      {
+        "dataset_name": "arsas",
+        "raw_rows": 19897,
+        "missing_or_empty": 0,
+        "malformed_rows": 0,
+        "duplicate_rows": 88,
+        "clean_rows": 18590,
+        "notes": "Dropped Mixed class rows=1219 to standardize 3-class sentiment (Negative/Neutral/Positive)."
+      },
+      {
+        "dataset_name": "astd",
+        "raw_rows": 9694,
+        "missing_or_empty": 0,
+        "malformed_rows": 0,
+        "duplicate_rows": 0,
+        "clean_rows": 3224,
+        "notes": "Dropped Objective class rows=6470 for 3-class alignment."
+      },
+      {
+        "dataset_name": "arabizi_transliteration",
+        "raw_rows": 21499,
+        "missing_or_empty": 0,
+        "malformed_rows": 0,
+        "duplicate_rows": 1809,
+        "clean_rows": 19690,
+        "notes": "Gold Arabizi->Arabic word pairs; split 80/10/10 for train lexicon vs dev/test eval."
+      }
+    ],
+    "splits": {
+      "lid_train": 2405,
+      "lid_dev": 515,
+      "lid_test": 517,
+      "sent_train": 13942,
+      "sent_dev": 2324,
+      "sent_test": 2324,
+      "arabizi_train": 15752,
+      "arabizi_dev": 1969,
+      "arabizi_test": 1969,
+      "arabizi_lexicon_entries": 15547,
+      "zs_hineng": 744,
+      "zs_spaeng": 3324
+    }
+  },
+  "lid_token_counts": {
+    "OTHER_NE": 6878,
+    "AR": 45679,
+    "EN": 4202
+  },
+  "raw_msaea_tag_counts": {
+    "ne": 2688,
+    "lang1": 13317,
+    "other": 1707,
+    "lang2": 4100,
+    "ambiguous": 164,
+    "mixed": 2
+  },
+  "sentiment_label_counts": {
+    "Positive": 4380,
+    "Negative": 7340,
+    "Neutral": 6870
+  },
+  "lid_script_counts": {
+    "arabic": 48139,
+    "punct_other": 4691,
+    "digit": 968,
+    "latin": 2818,
+    "franco": 143
+  },
+  "sent_script_counts": {
+    "arabic": 349455,
+    "punct_other": 51666,
+    "latin": 11324,
+    "digit": 12410,
+    "franco": 9132
+  },
+  "lid_length_mean": 16.514111143439045,
+  "lid_length_p95": 33.0,
+  "sent_length_mean": 23.345185583647122,
+  "sent_length_p95": 47.0,
+  "switch_point_stats": {
+    "mean_switches_per_sentence": 0.7346523130637184,
+    "max_switches_per_sentence": 13,
+    "sentence_switching_types": {
+      "monolingual": 2465,
+      "multi_switch": 686,
+      "single_switch": 286
+    }
+  },
+  "top_franco_tokens": [
+    [
+      "hd2",
+      25
+    ],
+    [
+      "hd3",
+      23
+    ],
+    [
+      "hd1",
+      17
+    ],
+    [
+      "r2",
+      7
+    ],
+    [
+      "hd720p",
+      7
+    ],
+    [
+      "1st",
+      3
+    ],
+    [
+      "4k",
+      3
+    ],
+    [
+      "beinhd1",
+      3
+    ],
+    [
+      "2017https",
+      3
+    ],
+    [
+      "shams46",
+      3
+    ],
+    [
+      "mvc5",
+      2
+    ],
+    [
+      "30pm",
+      2
+    ],
+    [
+      "a6m",
+      2
+    ],
+    [
+      "2hd",
+      2
+    ],
+    [
+      "10a",
+      2
+    ],
+    [
+      "ta7fel",
+      2
+    ],
+    [
+      "1vs1",
+      2
+    ],
+    [
+      "0x",
+      2
+    ],
+    [
+      "0vs2",
+      2
+    ],
+    [
+      "mvc6",
+      1
+    ],
+    [
+      "2nd",
+      1
+    ],
+    [
+      "l8w",
+      1
+    ],
+    [
+      "2e4",
+      1
+    ],
+    [
+      "10th",
+      1
+    ],
+    [
+      "8th",
+      1
+    ]
+  ]
+}

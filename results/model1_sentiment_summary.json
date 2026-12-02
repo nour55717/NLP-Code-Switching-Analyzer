@@ -1,0 +1,50 @@
+{
+  "run_name": "model1",
+  "model_family": "scratch_transformer",
+  "backbone": "scratch_transformer",
+  "seeds": [
+    42,
+    123,
+    2024
+  ],
+  "trainable_params": 3013574,
+  "train_wall_sec": {
+    "mean": 162.28196659999472,
+    "std": 43.38834347234167
+  },
+  "peak_vram_mb": {
+    "mean": 220.3076171875,
+    "std": 0.0
+  },
+  "dev_inference_ms_per_sample": {
+    "mean": 0.49485936603611486,
+    "std": 0.23405507456433375
+  },
+  "task": "sentiment",
+  "dev_macro_f1": {
+    "mean": 0.7366009383566664,
+    "std": 0.0040712615634500085
+  },
+  "test_macro_f1": {
+    "mean": 0.7454505720004992,
+    "std": 0.004293133827978952
+  },
+  "test_accuracy": {
+    "mean": 0.7630522088353414,
+    "std": 0.0021466766418668792
+  },
+  "test_per_class_f1": {
+    "Negative": {
+      "mean": 0.8129501387746312,
+      "std": 0.002379708653651872
+    },
+    "Neutral": {
+      "mean": 0.7871898663357877,
+      "std": 0.0028780934153043326
+    },
+    "Positive": {
+      "mean": 0.6362117108910788,
+      "std": 0.013992410556884263
+    }
+  }
+}

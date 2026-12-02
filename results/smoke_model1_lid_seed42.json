@@ -1,0 +1,96 @@
+{
+  "run_name": "smoke_model1",
+  "model_family": "scratch_transformer",
+  "task": "lid",
+  "seed": 42,
+  "device": "cuda",
+  "params": {
+    "total_params": 263078,
+    "trainable_params": 263078
+  },
+  "hyperparameters": {
+    "d_model": 64,
+    "n_heads": 4,
+    "n_layers": 2,
+    "d_ff": 128,
+    "dropout": 0.1,
+    "norm_first": true,
+    "pos_encoding": "sinusoidal",
+    "use_franco_normalization": true,
+    "use_char_features": true,
+    "lr": 0.001,
+    "batch_size": 16
+  },
+  "best_epoch": 2,
+  "epochs_ran": 2,
+  "train_wall_sec": 0.7497689000010723,
+  "peak_vram_mb": 97.42724609375,
+  "dev_inference_ms_per_sample": 0.49304333321439725,
+  "dev_metrics": {
+    "macro_f1": 0.47084541787512085,
+    "micro_f1": 0.8590240123934935,
+    "accuracy": 0.8590240123934935,
+    "per_class_f1": {
+      "AR": 0.918091809180918,
+      "EN": 0.0,
+      "OTHER_NE": 0.49444444444444446
+    },
+    "confusion_matrix": [
+      [
+        1020,
+        0,
+        18
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        164,
+        0,
+        89
+      ]
+    ],
+    "labels": [
+      "AR",
+      "EN",
+      "OTHER_NE"
+    ],
+    "n_tokens": 1291
+  },
+  "test_metrics": {
+    "macro_f1": 0.4433184410301115,
+    "micro_f1": 0.8425760286225402,
+    "accuracy": 0.8425760286225402,
+    "per_class_f1": {
+      "AR": 0.9089026915113871,
+      "EN": 0.0,
+      "OTHER_NE": 0.42105263157894735
+    },
+    "confusion_matrix": [
+      [
+        878,
+        0,
+        22
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        154,
+        0,
+        64
+      ]
+    ],
+    "labels": [
+      "AR",
+      "EN",
+      "OTHER_NE"
+    ],
+    "n_tokens": 1118
+  },
+  "checkpoint_dir": "D:\\Semester 7\\NLP\\final project\\checkpoints\\smoke_model1_lid_seed42"
+}

@@ -1,0 +1,681 @@
+{
+  "model1_2x2": {
+    "normT_charT_lid": {
+      "run_name": "model1",
+      "model_family": "scratch_transformer",
+      "backbone": "scratch_transformer",
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "trainable_params": 1077510,
+      "train_wall_sec": {
+        "mean": 34.44668513333212,
+        "std": 5.04090079892524
+      },
+      "peak_vram_mb": {
+        "mean": 199.67529296875,
+        "std": 0.9004562916672442
+      },
+      "dev_inference_ms_per_sample": {
+        "mean": 0.4213930744264112,
+        "std": 0.006921732271351192
+      },
+      "task": "lid",
+      "dev_macro_f1": {
+        "mean": 0.8439017604671907,
+        "std": 0.005839835152951646
+      },
+      "test_macro_f1": {
+        "mean": 0.8443807822729638,
+        "std": 0.004259786735025172
+      },
+      "test_accuracy": {
+        "mean": 0.9162762022194822,
+        "std": 0.0010654731933264195
+      },
+      "test_per_class_f1": {
+        "AR": {
+          "mean": 0.9521637944937514,
+          "std": 0.0002836553929051823
+        },
+        "EN": {
+          "mean": 0.8476118217779871,
+          "std": 0.009289606377666597
+        },
+        "OTHER_NE": {
+          "mean": 0.7333667305471524,
+          "std": 0.004501224530648733
+        }
+      }
+    },
+    "normT_charT_sentiment": {
+      "run_name": "model1",
+      "model_family": "scratch_transformer",
+      "backbone": "scratch_transformer",
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "trainable_params": 3013574,
+      "train_wall_sec": {
+        "mean": 162.28196659999472,
+        "std": 43.38834347234167
+      },
+      "peak_vram_mb": {
+        "mean": 220.3076171875,
+        "std": 0.0
+      },
+      "dev_inference_ms_per_sample": {
+        "mean": 0.49485936603611486,
+        "std": 0.23405507456433375
+      },
+      "task": "sentiment",
+      "dev_macro_f1": {
+        "mean": 0.7366009383566664,
+        "std": 0.0040712615634500085
+      },
+      "test_macro_f1": {
+        "mean": 0.7454505720004992,
+        "std": 0.004293133827978952
+      },
+      "test_accuracy": {
+        "mean": 0.7630522088353414,
+        "std": 0.0021466766418668792
+      },
+      "test_per_class_f1": {
+        "Negative": {
+          "mean": 0.8129501387746312,
+          "std": 0.002379708653651872
+        },
+        "Neutral": {
+          "mean": 0.7871898663357877,
+          "std": 0.0028780934153043326
+        },
+        "Positive": {
+          "mean": 0.6362117108910788,
+          "std": 0.013992410556884263
+        }
+      }
+    },
+    "normT_charF_lid": {
+      "run_name": "abl_m1_normT_charF",
+      "model_family": "scratch_transformer",
+      "backbone": "scratch_transformer",
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "trainable_params": 1012870,
+      "train_wall_sec": {
+        "mean": 56.262866033328464,
+        "std": 5.3367359265184175
+      },
+      "peak_vram_mb": {
+        "mean": 145.3193359375,
+        "std": 0.0
+      },
+      "dev_inference_ms_per_sample": {
+        "mean": 0.8843356634197835,
+        "std": 0.11122925359008845
+      },
+      "task": "lid",
+      "dev_macro_f1": {
+        "mean": 0.7213205231628464,
+        "std": 0.005389018813236758
+      },
+      "test_macro_f1": {
+        "mean": 0.6958709330952425,
+        "std": 0.0038233448800385414
+      },
+      "test_accuracy": {
+        "mean": 0.8531853678586109,
+        "std": 0.005235565857437294
+      },
+      "test_per_class_f1": {
+        "AR": {
+          "mean": 0.9152780024254376,
+          "std": 0.003202488401485167
+        },
+        "EN": {
+          "mean": 0.5230712452708759,
+          "std": 0.0019977005783421947
+        },
+        "OTHER_NE": {
+          "mean": 0.6492635515894141,
+          "std": 0.00678283893078693
+        }
+      }
+    },
+    "normT_charF_sentiment": {
+      "run_name": "abl_m1_normT_charF",
+      "model_family": "scratch_transformer",
+      "backbone": "scratch_transformer",
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "trainable_params": 2938630,
+      "train_wall_sec": {
+        "mean": 73.8737889333376,
+        "std": 8.528362763198245
+      },
+      "peak_vram_mb": {
+        "mean": 167.13671875,
+        "std": 0.0
+      },
+      "dev_inference_ms_per_sample": {
+        "mean": 0.10557283419486947,
+        "std": 0.0029524021541810566
+      },
+      "task": "sentiment",
+      "dev_macro_f1": {
+        "mean": 0.7505389689456711,
+        "std": 0.005751570853597651
+      },
+      "test_macro_f1": {
+        "mean": 0.7547045473234714,
+        "std": 0.0014548086143580678
+      },
+      "test_accuracy": {
+        "mean": 0.7707974756167527,
+        "std": 0.0010142093820805305
+      },
+      "test_per_class_f1": {
+        "Negative": {
+          "mean": 0.8185474830460678,
+          "std": 0.0016031284153883896
+        },
+        "Neutral": {
+          "mean": 0.7960380457825762,
+          "std": 0.0024375809378032027
+        },
+        "Positive": {
+          "mean": 0.6495281131417702,
+          "std": 0.004037579174816709
+        }
+      }
+    },
+    "normF_charT_lid": {
+      "run_name": "abl_m1_normF_charT",
+      "model_family": "scratch_transformer",
+      "backbone": "scratch_transformer",
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "trainable_params": 1078118,
+      "train_wall_sec": {
+        "mean": 75.23840399999851,
+        "std": 2.1289160038117565
+      },
+      "peak_vram_mb": {
+        "mean": 199.97867838541666,
+        "std": 0.5892556509887895
+      },
+      "dev_inference_ms_per_sample": {
+        "mean": 1.0135047249160678,
+        "std": 0.12234191005017751
+      },
+      "task": "lid",
+      "dev_macro_f1": {
+        "mean": 0.8540380344496302,
+        "std": 0.004108477263306585
+      },
+      "test_macro_f1": {
+        "mean": 0.8553941653826745,
+        "std": 0.0008563821437227475
+      },
+      "test_accuracy": {
+        "mean": 0.9226058364159474,
+        "std": 0.002098191371656423
+      },
+      "test_per_class_f1": {
+        "AR": {
+          "mean": 0.9562483168373875,
+          "std": 0.0016403544903106798
+        },
+        "EN": {
+          "mean": 0.8685928007333447,
+          "std": 0.0070276662351479655
+        },
+        "OTHER_NE": {
+          "mean": 0.7413413785772914,
+          "std": 0.006125228100423417
+        }
+      }
+    },
+    "normF_charT_sentiment": {
+      "run_name": "abl_m1_normF_charT",
+      "model_family": "scratch_transformer",
+      "backbone": "scratch_transformer",
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "trainable_params": 3016454,
+      "train_wall_sec": {
+        "mean": 703.1342976333399,
+        "std": 792.5664384531939
+      },
+      "peak_vram_mb": {
+        "mean": 221.26611328125,
+        "std": 0.0
+      },
+      "dev_inference_ms_per_sample": {
+        "mean": 0.3048334624177811,
+        "std": 0.024588021334228546
+      },
+      "task": "sentiment",
+      "dev_macro_f1": {
+        "mean": 0.7435228214198042,
+        "std": 0.00579609147720992
+      },
+      "test_macro_f1": {
+        "mean": 0.7423053498731315,
+        "std": 0.004057376293520096
+      },
+      "test_accuracy": {
+        "mean": 0.7591795754446357,
+        "std": 0.003948909896137759
+      },
+      "test_per_class_f1": {
+        "Negative": {
+          "mean": 0.8075721430333361,
+          "std": 0.0036621301391611158
+        },
+        "Neutral": {
+          "mean": 0.7862754768991929,
+          "std": 0.006603219871058408
+        },
+        "Positive": {
+          "mean": 0.6330684296868654,
+          "std": 0.009687743199320508
+        }
+      }
+    },
+    "normF_charF_lid": {
+      "run_name": "abl_m1_normF_charF",
+      "model_family": "scratch_transformer",
+      "backbone": "scratch_transformer",
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "trainable_params": 1013510,
+      "train_wall_sec": {
+        "mean": 51.32815183332908,
+        "std": 3.6108687958683556
+      },
+      "peak_vram_mb": {
+        "mean": 147.6943359375,
+        "std": 0.0
+      },
+      "dev_inference_ms_per_sample": {
+        "mean": 0.6658374109986603,
+        "std": 0.027392048385872645
+      },
+      "task": "lid",
+      "dev_macro_f1": {
+        "mean": 0.7251405210339187,
+        "std": 0.00598678689138463
+      },
+      "test_macro_f1": {
+        "mean": 0.6985796901629738,
+        "std": 0.003779771561298793
+      },
+      "test_accuracy": {
+        "mean": 0.8494451294697903,
+        "std": 0.007939511729718997
+      },
+      "test_per_class_f1": {
+        "AR": {
+          "mean": 0.911845720279911,
+          "std": 0.00602532746084061
+        },
+        "EN": {
+          "mean": 0.5386654910507992,
+          "std": 0.013980575446521603
+        },
+        "OTHER_NE": {
+          "mean": 0.6452278591582113,
+          "std": 0.014330645005114197
+        }
+      }
+    },
+    "normF_charF_sentiment": {
+      "run_name": "abl_m1_normF_charF",
+      "model_family": "scratch_transformer",
+      "backbone": "scratch_transformer",
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "trainable_params": 2941574,
+      "train_wall_sec": {
+        "mean": 71.17425353334208,
+        "std": 13.705826000409198
+      },
+      "peak_vram_mb": {
+        "mean": 167.53125,
+        "std": 0.0
+      },
+      "dev_inference_ms_per_sample": {
+        "mean": 0.10639542455416828,
+        "std": 0.0031899654581045442
+      },
+      "task": "sentiment",
+      "dev_macro_f1": {
+        "mean": 0.7438897414609024,
+        "std": 0.00701648872755989
+      },
+      "test_macro_f1": {
+        "mean": 0.7534295996695443,
+        "std": 0.006079507290749235
+      },
+      "test_accuracy": {
+        "mean": 0.7707974756167527,
+        "std": 0.005262173358532476
+      },
+      "test_per_class_f1": {
+        "Negative": {
+          "mean": 0.8188829449471172,
+          "std": 0.002575892027012851
+        },
+        "Neutral": {
+          "mean": 0.7958462619815428,
+          "std": 0.007499767509101034
+        },
+        "Positive": {
+          "mean": 0.6455595920799726,
+          "std": 0.011183957650016816
+        }
+      }
+    }
+  },
+  "model1_arch": {
+    "post_ln_lid": {
+      "run_name": "abl_m1_postln",
+      "model_family": "scratch_transformer",
+      "backbone": "scratch_transformer",
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "trainable_params": 1076998,
+      "train_wall_sec": {
+        "mean": 69.439134500004,
+        "std": 3.868086607375615
+      },
+      "peak_vram_mb": {
+        "mean": 196.78466796875,
+        "std": 0.0
+      },
+      "dev_inference_ms_per_sample": {
+        "mean": 1.2125581877025802,
+        "std": 0.17742954855154686
+      },
+      "task": "lid",
+      "dev_macro_f1": {
+        "mean": 0.843213321611127,
+        "std": 0.0006574283937822743
+      },
+      "test_macro_f1": {
+        "mean": 0.8372849776057846,
+        "std": 0.012612020053050682
+      },
+      "test_accuracy": {
+        "mean": 0.9144677353062063,
+        "std": 0.004587563136962601
+      },
+      "test_per_class_f1": {
+        "AR": {
+          "mean": 0.952187868386502,
+          "std": 0.001787070932058673
+        },
+        "EN": {
+          "mean": 0.8396804032118127,
+          "std": 0.015727703577919163
+        },
+        "OTHER_NE": {
+          "mean": 0.7199866612190391,
+          "std": 0.021957095383187266
+        }
+      }
+    },
+    "no_pos_enc_lid": {
+      "run_name": "abl_m1_nopos",
+      "model_family": "scratch_transformer",
+      "backbone": "scratch_transformer",
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "trainable_params": 1077510,
+      "train_wall_sec": {
+        "mean": 80.6019040000004,
+        "std": 2.515384219868948
+      },
+      "peak_vram_mb": {
+        "mean": 199.51123046875,
+        "std": 0.0
+      },
+      "dev_inference_ms_per_sample": {
+        "mean": 1.0552260194171197,
+        "std": 0.18450362883650373
+      },
+      "task": "lid",
+      "dev_macro_f1": {
+        "mean": 0.8433002066953331,
+        "std": 0.0055961452800713865
+      },
+      "test_macro_f1": {
+        "mean": 0.8425675673871517,
+        "std": 0.004834293272606955
+      },
+      "test_accuracy": {
+        "mean": 0.9146732429099876,
+        "std": 0.0023546544327829703
+      },
+      "test_per_class_f1": {
+        "AR": {
+          "mean": 0.9511625712746192,
+          "std": 0.0014753465381344983
+        },
+        "EN": {
+          "mean": 0.8453479490945305,
+          "std": 0.0090832768088141
+        },
+        "OTHER_NE": {
+          "mean": 0.7311921817923052,
+          "std": 0.007110815645617283
+        }
+      }
+    }
+  },
+  "pretrained_norm_ablation": {
+    "xlmr_no_norm_lid": {
+      "run_name": "abl_xlmr_nonorm",
+      "model_family": "pretrained_encoder",
+      "backbone": "xlm-roberta-base",
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "trainable_params": 85647363,
+      "train_wall_sec": {
+        "mean": 114.49618700000185,
+        "std": 0.4227692902153923
+      },
+      "peak_vram_mb": {
+        "mean": 1562.4326171875,
+        "std": 0.4699094208895358
+      },
+      "dev_inference_ms_per_sample": {
+        "mean": 1.6394744983958656,
+        "std": 0.006651609199836902
+      },
+      "task": "lid",
+      "dev_macro_f1": {
+        "mean": 0.9337585009742937,
+        "std": 0.0015318495805425945
+      },
+      "test_macro_f1": {
+        "mean": 0.9312535438823991,
+        "std": 0.0008778656966916872
+      },
+      "test_accuracy": {
+        "mean": 0.9633785450061652,
+        "std": 0.00026636829833161344
+      },
+      "test_per_class_f1": {
+        "AR": {
+          "mean": 0.9796230878231128,
+          "std": 0.00022692805665556231
+        },
+        "EN": {
+          "mean": 0.9423085560953921,
+          "std": 0.002703399686197083
+        },
+        "OTHER_NE": {
+          "mean": 0.8718289877286924,
+          "std": 0.001562723838381817
+        }
+      }
+    },
+    "xlmr_no_norm_sentiment": {
+      "run_name": "abl_xlmr_nonorm",
+      "model_family": "pretrained_encoder",
+      "backbone": "xlm-roberta-base",
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "trainable_params": 85647363,
+      "train_wall_sec": {
+        "mean": 152.67716703334008,
+        "std": 4.630263686200767
+      },
+      "peak_vram_mb": {
+        "mean": 1402.44677734375,
+        "std": 0.0
+      },
+      "dev_inference_ms_per_sample": {
+        "mean": 1.4344063253018111,
+        "std": 0.0008914293600176855
+      },
+      "task": "sentiment",
+      "dev_macro_f1": {
+        "mean": 0.7933392505609277,
+        "std": 0.0015212368645840708
+      },
+      "test_macro_f1": {
+        "mean": 0.8008527894836418,
+        "std": 0.004515936712394122
+      },
+      "test_accuracy": {
+        "mean": 0.8113884107860011,
+        "std": 0.0036903844894631698
+      },
+      "test_per_class_f1": {
+        "Negative": {
+          "mean": 0.8465845614445936,
+          "std": 0.0015319707235253168
+        },
+        "Neutral": {
+          "mean": 0.8302104713970214,
+          "std": 0.0036324981550295084
+        },
+        "Positive": {
+          "mean": 0.7257633356093104,
+          "std": 0.009510668147596001
+        }
+      }
+    },
+    "model3_no_norm": {
+      "run_name": "abl_m3_nonorm",
+      "model_family": "multitask_encoder",
+      "backbone": "xlm-roberta-base",
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "trainable_params": 85649670,
+      "train_wall_sec": {
+        "mean": 213.19072340001003,
+        "std": 0.4152257146928032
+      },
+      "peak_vram_mb": {
+        "mean": 1402.4765625,
+        "std": 0.0
+      },
+      "dev_inference_ms_per_sample": {
+        "mean": 1.4452383820635848,
+        "std": 0.0004686343312114748
+      },
+      "dev_lid_macro_f1": {
+        "mean": 0.9152706133455375,
+        "std": 0.004702033239469352
+      },
+      "test_lid_macro_f1": {
+        "mean": 0.9135742249349921,
+        "std": 0.0020108549376366565
+      },
+      "test_lid_accuracy": {
+        "mean": 0.9533497739416359,
+        "std": 0.001230302469962677
+      },
+      "dev_sent_macro_f1": {
+        "mean": 0.786150011255475,
+        "std": 0.004996740544782505
+      },
+      "test_sent_macro_f1": {
+        "mean": 0.7989154787052909,
+        "std": 0.004450278813630581
+      },
+      "test_sent_accuracy": {
+        "mean": 0.8095238095238094,
+        "std": 0.004770019836005713
+      }
+    }
+  },
+  "significance": {
+    "m1_lid_char_gain": {
+      "macro_f1_a": 0.7032342872909457,
+      "macro_f1_b": 0.8560545444835835,
+      "diff_b_minus_a": 0.1528202571926378,
+      "ci_95_low": 0.13957268624975527,
+      "ci_95_high": 0.16821412865882918,
+      "p_value": 0.001
+    },
+    "m1_lid_norm_plus_char_gain": {
+      "macro_f1_a": 0.7032342872909457,
+      "macro_f1_b": 0.850402220369578,
+      "diff_b_minus_a": 0.1471679330786323,
+      "ci_95_low": 0.13326590885409756,
+      "ci_95_high": 0.16172981220458718,
+      "p_value": 0.001
+    },
+    "xlmr_sent_norm_gain": {
+      "macro_f1_a": 0.7950599550455909,
+      "macro_f1_b": 0.7986518143581316,
+      "diff_b_minus_a": 0.0035918593125406906,
+      "ci_95_low": -0.00818515398736879,
+      "ci_95_high": 0.015147316131227561,
+      "p_value": 0.524
+    }
+  }
+}
